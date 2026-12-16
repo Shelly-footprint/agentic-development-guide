@@ -72,6 +72,18 @@ class CheckPracticeTest(unittest.TestCase):
         self.assertEqual(list(self.home.iterdir()), [])
         self.assertEqual(list(self.codex.iterdir()), [])
 
+    def test_project_start_does_not_claim_activation(self):
+        folder = self.codex/'skills'/'project-start'
+        folder.mkdir(parents=True)
+        entry = folder/'SKILL.md'
+        body = '---\nname: project-start\n---\nlocal version'
+        entry.write_text(body, encoding='utf-8')
+        result = self.run_check(['--project', str(self.project)])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('project-start 发现文件，需新会话试用', result.stdout)
+        self.assertEqual(entry.read_text(encoding='utf-8'), body)
+        self.assertEqual(list(self.project.iterdir()), [])
+
     def test_success_prints_three_real_file_uris_with_special_relative_path(self):
         name = '练习 目录 #1'
         result = self.run_check(

@@ -1,6 +1,6 @@
 # 今天想做什么？
 
-**不用先装齐。** [零基础先做练习](../start/README.md)。已有任务就挑下方一句，附上允许处理的文件。让 AI 先检查能否直接用，做完给可打开的结果。需要你登录时，它要指出在哪操作，等你完成后接着原任务验证。
+**不用先装齐。** [让 AI 帮我开工](../skills/project-start/config.md) · [按问题找技能](choose.md)。已有任务就挑下方一句，附上允许处理的文件。让 AI 先检查能否直接用，做完给可打开的结果。需要你登录时，它要指出在哪操作，等你完成后接着原任务验证。
 
 [安装地址与试用指令](install.md) · [产品验收与任务交接](../practices/delivery.md)
 
@@ -80,6 +80,6 @@
 
 2026-12-16 对照本机技能目录与当前会话清单。盘点时列出 **76 项**，含兼容别名和辅助技能，另有 **31 项**在本机找到说明文件但本轮未列出。两份同名 visualize 合并计数，另有 20 份素材模板单列。数字代表名称，不能当成已经试用的数量。
 
-原清单共 107 个名称。另新增三份仓库技能 [product-acceptance](../skills/product-acceptance/SKILL.md)、[issue-context-pack](../skills/issue-context-pack/SKILL.md) 和 [agent-delivery](../skills/agent-delivery/SKILL.md)，合计收录 110 个名称。仓库提供技能与当前客户端已经安装分开统计。
+原清单共 107 个名称。另收录四份仓库技能 [project-start](../skills/project-start/config.md)、 [product-acceptance](../skills/product-acceptance/SKILL.md)、[issue-context-pack](../skills/issue-context-pack/SKILL.md) 和 [agent-delivery](../skills/agent-delivery/SKILL.md)，合计收录 111 个名称。仓库提供技能与当前客户端已经安装分开统计。
 
 下次更新按同样方法查重。保留技能名、来源、场景、可复制指令、验证范围和权限提醒。新增工具先写「待验证」，能拿出结果再更新。换电脑或换 Agent 时重新确认清单。

@@ -1,29 +1,32 @@
 # 看到一个 Skill，怎么用起来？
 
+[帮我准备项目](../skills/project-start/config.md) · [按问题挑一个](choose.md) · [回到首页](../README.md)
+
 **先把下面这句和你想用的链接一起给 Codex。** 不用自己开终端。Skill 是给 AI 的一套办事步骤。
 
 > 请先检查我有没有装过这个技能，能不能直接用。缺少时核对下面的来源和它会做什么，确认是我指定的技能再帮我安装。已有同名不要覆盖。用一个不改文件、不发消息的小例子验证，再告诉我下次怎么叫它。需要登录时告诉我在哪里点。
 
 ## 装完还要做什么？
 
-- **本手册四个技能**　不用另跑项目 setup。请 AI 查实际清单，再用一条假任务试一次。只显示名字还不够。
+- **本仓库五个技能**　不用另跑项目 setup。请 AI 查实际清单，再用一条假任务试一次。只显示名字还不够。
 - **Matt 工程技能**　安装后每个项目先检查一次 [setup 三项](../start/README.md#用-matt-的工程技能时先做项目-setup)。先读配置再补缺项。已有项目不重复初始化。
 - **需要账号的工具**　AI 先只读试指定样本。遇到登录或权限选择，由本人操作，完成后 AI 重试原动作。装技能不会自动获得账号权限。
 
 [没有装任何技能？先跑一轮离线练习](../start/README.md)
 
-## 本手册的四个技能
+## 本仓库的五个技能
 
 点名字能看到完整文件夹。私有仓库需要读取权限。给其他人用时，只分享有权分享的文件。可以把整个技能文件夹交给对方，无需开放整本手册。
 
+- [project-start](../skills/project-start/config.md)　**项目准备**。试说「用 project-start 只读检查这个空白项目，先跳过 GitHub」。[完整文件夹](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/project-start)
 - [journey-review](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/journey-review)　**动手前评计划**。试说「用 $journey-review 比较两种找回文章的办法。只给计划。」
 - [issue-context-pack](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/issue-context-pack)　**换人前做交接**。试说「用 $issue-context-pack 把我附的待办整理给下一位 AI。没有批准的标出来，只给草稿。」
 - [product-acceptance](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/product-acceptance)　**做完后验体验**。试说「用 $product-acceptance 看这张首页截图。告诉我新手怎么开始，哪些还得实际点一下才知道。」
 - [agent-delivery](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/agent-delivery)　**把一件事交付到底**。主 Agent 规划，DSH 执行，另一位 AI 独立验收。安装技能不会自动开通 DSH 或后台服务。
 
-**想一次装好这四项，复制下面一段。**
+**Codex 用户想一次装好五项，复制下面一段。只需一项时保留对应路径即可。**
 
-> 请用 $skill-installer 从 GitHub 的 Shelly-footprint/agentic-development-guide 仓库 main 分支安装 skills/journey-review、skills/issue-context-pack、skills/product-acceptance 和 skills/agent-delivery。跳过已装的，保留整个目录。打不开私有仓库请说清缺哪种访问，不要让我把密码贴出来。安装后逐一核对。
+> 请用 $skill-installer 从 GitHub 的 Shelly-footprint/agentic-development-guide 仓库 main 分支安装 skills/project-start、skills/journey-review、skills/issue-context-pack、skills/product-acceptance 和 skills/agent-delivery。跳过已装的，保留整个目录。打不开私有仓库请说清缺哪种访问，不要让我把密码贴出来。安装后逐一核对。
 
 下一轮输入 $ 看有没有出现。没刷新就新开会话再查。看得到名字后还要做上面的小练习。打不开私有仓库时，也可把已经下载的完整目录交给 AI，核对后放到个人技能目录。安装器提示 404 时，让 AI 先核对地址和读取权限。能通过已授权连接器读取时，逐文件核对本地副本，保留文件夹结构再安装。不要公开仓库或粘贴令牌。
 
@@ -31,7 +34,7 @@
 
 ## 一条指令交给多个 AI
 
-**先练习派工，暂不调用 DSH。** 把[第一堂练习](../start/README.md)的两份网页放进练习目录，发下面一段话给 AI。
+**先练习派工，暂不调用 DSH。** 把[可选练习](../start/README.md)的两份网页放进练习目录，发下面一段话给 AI。
 
 ```text
 用 $agent-delivery 预演派工。

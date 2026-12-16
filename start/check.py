@@ -5,7 +5,7 @@ import os
 import re
 import shutil
 
-SKILLS = ('journey-review', 'issue-context-pack', 'product-acceptance', 'agent-delivery')
+SKILLS = ('project-start', 'journey-review', 'issue-context-pack', 'product-acceptance', 'agent-delivery')
 
 
 def text(path):
@@ -36,7 +36,7 @@ def inspect(project):
     roots.extend(p / '.agents/skills' for p in parents)
     for name in SKILLS:
         files = {p.resolve() for root in roots for p in [root/name/'SKILL.md'] if p.is_file()}
-        state = '未在常用目录发现，直接把练习指令发给 AI'
+        state = '未在常用目录发现，按需核对客户端清单'
         if len(files) > 1:
             state = '同名多份，先核对加载来源'
         elif files:
@@ -72,7 +72,7 @@ def inspect(project):
     for label, rel in [('待办位置', 'issue-tracker'), ('反馈标签', 'triage-labels'), ('术语和决定', 'domain')]:
         found = any(text(folder/('docs/agents/' + rel + '.md')).strip() for folder in parents)
         print(label, '有常见说明文件，需核实内容' if found else '未发现常见文件，检查项目是否另有约定')
-    print('下一步：先做离线练习。要用 Matt 工程技能时，把三项项目约定交给 AI 逐项复核。')
+    print('下一步请让 AI 根据项目目标核对缺项。要用 Matt 工程技能时，把三项项目约定交给 AI 逐项复核。')
 
 
 def practice(out):

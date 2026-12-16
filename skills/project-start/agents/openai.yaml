@@ -1,0 +1,4 @@
+interface:
+  display_name: "帮我开始开发"
+  short_description: "检查新项目或已有项目，按需补齐开发配置，验证后告诉你下一步"
+  default_prompt: "请用 $project-start 检查我选定的项目，先只读，告诉我能否开始和最少要补什么。"
