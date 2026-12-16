@@ -47,14 +47,35 @@ class Handbook(unittest.TestCase):
                         pending.append(path)
         self.assertEqual(set(pages), visited)
 
-    def test_first_visit_needs_only_the_exercise_text(self):
+    def test_home_explains_the_guide_and_routes_readers(self):
         home = (ROOT / 'README.md').read_text(encoding='utf-8')
-        lesson = (ROOT / 'start/README.md').read_text(encoding='utf-8')
         visible = re.sub(r'<details>.*?</details>', '', home, flags=re.S)
-        self.assertEqual([url for _, _, url in LINK.findall(visible)], ['start/README.md'])
-        for page in (home, lesson):
-            self.assertIn('Download ZIP', page)
-            self.assertIn('exercise.html', page)
+        intro = visible.split('\n## ', 1)[0]
+        self.assertIn('Agentic Development Guide', intro)
+        self.assertIn('产品', intro)
+        routes = {urlsplit(href).path for _, _, href in LINK.findall(visible)}
+        for page in ('start/README.md', 'practices/README.md', 'tools/README.md',
+                     'collaboration/working-agreement.md', 'notes/README.md'):
+            self.assertIn(page, routes)
+        for detail in ('Download ZIP', 'exercise.html', 'before.html', 'work.html'):
+            self.assertNotIn(detail, home)
+
+    def test_home_shows_both_diagrams_without_expanding_details(self):
+        home = (ROOT / 'README.md').read_text(encoding='utf-8')
+        visible = re.sub(r'<details>.*?</details>', '', home, flags=re.S)
+        figures = FENCE.findall(visible)
+        for labels in (('真实开发实践', '验证', '最佳实践', '工具', '下一次', '↺'),
+                       ('README', '快速开始', '开发最佳实践', '工具', '人机协作', '实践笔记')):
+            with self.subTest(labels=labels):
+                self.assertTrue(any(all(label in fig for label in labels)
+                                    for fig in figures))
+
+    def test_first_visit_needs_only_the_exercise_text(self):
+        lesson = (ROOT / 'start/README.md').read_text(encoding='utf-8')
+        self.assertIn('快速开始', lesson.splitlines()[0])
+        self.assertIn('Download ZIP', lesson)
+        self.assertIn('exercise.html', lesson)
+        self.assertLess(lesson.index('```text'), lesson.index('Download ZIP'))
         prompt = FENCE.search(lesson).group(1)
         for sample in ('周末散步', '厨房笔记', '窗台上的春天', '海边', '薄荷', '火星',
                        '清空', 'before.html', 'work.html', '未测'):
