@@ -29,7 +29,8 @@
 ```text
 请完成这次离线练习。
 只新建练习目录，保留原件。
-有 start/exercise.html 就用它。
+有练习文件就用
+start/exercise.html。
 缺文件时按下列内容新建。
 做一页可搜索的三篇假收藏。
 《周末散步》正文有「海边」。
@@ -128,13 +129,16 @@ AI 做一件小事，交给另一位复测
 [check.py](check.py) 只用 Python 3 标准库。默认只读，检查常用目录、七份技能、项目说明和同名仓库线索。不会检查账号权限、网络或插件内部状态。目录存在只能证明有文件。历史链接也可能触发提示，继续核实后再决定。
 
 ```sh
-python3 start/check.py --project .
+python3 start/check.py \
+  --project .
 ```
 
 仅在用户选择的练习位置创建副本。下面的示例假设当前目录是手册根目录，且旁边的 practice 是用户同意使用的新目录。路径有空格要加引号。目录已存在时换新名称，不能覆盖。
 
 ```sh
-python3 start/check.py --project . --practice ../practice
+python3 start/check.py \
+  --project . \
+  --practice ../practice
 ```
 
 复现和修复由接单的 AI 完成。脚本只准备练习和检查条件，没有自动登录、后台运行或写入项目配置的功能。

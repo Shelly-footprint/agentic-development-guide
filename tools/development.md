@@ -11,7 +11,7 @@
 ```text
 「让人更容易找回收藏」
 ├ 连问题都没说清 → grilling
-├ 核对旧决定 → grill-with-docs
+├ 查旧约定 → grill-with-docs
 ├ 想先点一点看 → prototype
 ├ 体验定了 → to-spec 写需求
 └ 范围定了 → to-tickets 拆任务

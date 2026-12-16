@@ -86,7 +86,8 @@ class Handbook(unittest.TestCase):
                 self.assertEqual(body.count('<details>'), body.count('</details>'))
                 self.assertEqual(body.count('<details>'), body.count('<summary>'))
                 self.assertNotIn('```', FENCE.sub('', body))
-                for block in re.findall(r'^```text\n(.*?)^```', body, re.S | re.M):
+                for block in re.findall(r'^```(?:text|sh)\n(.*?)^```', body, re.S | re.M):
                     for line in block.splitlines():
                         # Conservative estimate for narrow screens. Confirm in browser too.
-                        self.assertLessEqual(sum(2 if east_asian_width(c) in ('W', 'F') else 1 for c in line), 34, line)
+                        width = sum(14 if east_asian_width(c) in ('W', 'F') else 8.5 for c in line)
+                        self.assertLessEqual(width, 240, line)

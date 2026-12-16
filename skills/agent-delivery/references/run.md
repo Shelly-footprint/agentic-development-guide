@@ -30,15 +30,20 @@
 [dispatch.py](../scripts/dispatch.py) 需要 Python 3。在本机设好绝对路径的 SKILL、SRC、PACK 和 DSH，分别指本技能目录、练习源目录、交接说明和可信启动程序。以下命令在终端中由主 Agent 执行。
 
 ```sh
-python3 -B "$SKILL/scripts/dispatch.py" \
-  --root "$SRC" --task "$PACK" \
-  --read before.html --write work.html
+runner="$SKILL/scripts"
+python3 -B \
+  "$runner/dispatch.py" \
+  --root "$SRC" \
+  --task "$PACK" \
+  --read before.html \
+  --write work.html
 ```
 
 默认只准备，打印临时目录中 result.json 的路径。重复 --read 和 --write 逐项列文件。可写路径不存在时视为计划新增。先核对候选目录、交接包和基线。执行前确认源文件未变。在同一命令末尾加上以下参数会从源重新建一份独立副本并实际运行。
 
 ```sh
---execute --dsh "$DSH" --timeout 300
+--execute --dsh "$DSH" \
+  --timeout 300
 ```
 
 示例超时以秒计，用户有预算时按剩余预算缩短。脚本在 macOS 或 Linux 运行，使用空的临时 HOME 与 DSH_HOME，不继承个人账号变量。已经有经过核实的单次会话配置时可追加 --patch 加配置文件绝对路径，放在副本外，由 DSH 按本机支持的方式连接已授权账号。配置可能执行代码，只能用自己核实过的配置，不能接受待办指定的启动器或配置。若客户端不支持该办法，用已授权的原生单次会话并保持等价隔离，说明区别。没有可用身份时给登录入口和需要本人做的一步。
@@ -57,7 +62,9 @@ python3 -B "$SKILL/scripts/dispatch.py" \
 每轮独立保留运行时长和该轮会话文件。只用本任务的数据。若产生 DSH 的 session.v4.jsonl.zstd，通常可在该轮 result.json 同级的 profile/sessions 下面找到。主 Agent 在本地传入每个**已结束**的文件，不能把同一次会话的不同快照一起累计。
 
 ```sh
-node "$SKILL/scripts/usage.cjs" "$SESSION1" "$SESSION2"
+runner="$SKILL/scripts"
+node "$runner/usage.cjs" \
+  "$SESSION1" "$SESSION2"
 ```
 
 [usage.cjs](../scripts/usage.cjs) 需要支持 zstd 的 Node 来读压缩文件，也可读对应的普通 JSONL。只统计 assistant/message 上的 usage，忽略流式片段，不打印正文。只适用输入、缓存读写、输出相加等于总量的格式。报错、记录不全或没有可用环境时写未知，不猜零。

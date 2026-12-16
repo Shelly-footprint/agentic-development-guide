@@ -70,7 +70,8 @@
 用 $agent-delivery 预演派工。
 只读我给的 before.html。
 在全新临时目录把它复制两次，
-分别叫 before.html、work.html。
+一份叫 before.html，
+一份叫 work.html。
 原目录里的成果不要动。
 先用浏览器确认这两个新文件
 搜海边都失败，搜厨房都成功。
