@@ -12,7 +12,7 @@
 
 ## 按任务找材料
 
-- 组织第一轮人机协作　[十步教程](skills/journey-review/references/SOP.md) · [六份工作模板](templates.md)
+- 组织第一轮人机协作　[点此跳到十步教程，再点「展开」](skills/journey-review/references/SOP.md#需要更多细节时再看) · [六份工作模板](templates.md)
 - 学习实践中有效的方法　[最佳实践与适用边界](practices/README.md)
 - 回顾真实经历，看看什么有效、哪里踩坑　[开发实践笔记](notes/README.md)
 - 今天该用什么工具　[按开发步骤选工具，直接复制指令](tools/README.md)
