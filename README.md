@@ -10,6 +10,13 @@
 - 直接复制一句话开始　[五条常用指令](skills/journey-review/references/SOP.md#五条可以直接复制的指令)
 - 理解为什么要先看完整用户路径　[一次返工的教训](skills/journey-review/references/SOP.md#为什么要先看完整过程)
 
+## 手里已经有一件事
+
+- [哪里安装 Skill？复制一句话让 AI 帮你装](tools/install.md)
+- [把待办交给下一位 AI，自己在 GitHub 看进度](practices/delivery.md#怎么让下一位-ai-接手)
+- [验收时，除了按钮能点还看什么？](practices/delivery.md#验收问五件事)
+- [修报错、精简老项目、提速和省费用](practices/automation.md)
+
 ## 按任务找材料
 
 - 组织第一轮人机协作　[点此跳到十步教程，再点「展开」](skills/journey-review/references/SOP.md#需要更多细节时再看) · [六份工作模板](templates.md)
@@ -44,4 +51,4 @@
 
 ## 想安装技能时
 
-直接复制指令就能练习。要让 Codex 反复使用这套方法，可以把整个 `skills/journey-review` 文件夹复制到用户技能目录，保留 references 子目录。发现同名技能先比较并备份。在新会话输入「用 $journey-review 评审我的想法，只给计划，先别发布」。
+[打开安装页](tools/install.md)，找到评计划、交接或验收，复制对应指令。也可以先用上面的例子练习，不用先装齐所有工具。

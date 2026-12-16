@@ -1,0 +1,43 @@
+# 看到一个 Skill，怎么用起来？
+
+**先把下面这句和你想用的链接一起给 Codex。** 不用自己开终端。Skill 是给 AI 的一套办事步骤。
+
+> 请先检查我有没有装过这个技能，能不能直接用。缺少时核对下面的来源和它会做什么，确认是我指定的技能再帮我安装。已有同名不要覆盖。用一个不改文件、不发消息的小例子验证，再告诉我下次怎么叫它。需要登录时告诉我在哪里点。
+
+## 本手册的三个技能
+
+点名字能看到完整文件夹。私有仓库需要读取权限。给其他人用时，只分享有权分享的文件。可以把整个技能文件夹交给对方，无需开放整本手册。
+
+- [journey-review](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/journey-review)　**动手前评计划**。试说「用 $journey-review 比较两种找回文章的办法。只给计划。」
+- [issue-context-pack](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/issue-context-pack)　**换人前做交接**。试说「用 $issue-context-pack 把我附的待办整理给下一位 AI。没有批准的标出来，只给草稿。」
+- [product-acceptance](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/product-acceptance)　**做完后验体验**。试说「用 $product-acceptance 看这张首页截图。告诉我新手怎么开始，哪些还得实际点一下才知道。」
+
+**想一次装好这三项，复制下面一段。**
+
+> 请用 $skill-installer 从 GitHub 的 Shelly-footprint/agentic-development-guide 仓库 main 分支安装 skills/journey-review、skills/issue-context-pack 和 skills/product-acceptance。跳过已装的，保留整个目录。打不开私有仓库请说清缺哪种访问，不要让我把密码贴出来。安装后逐一核对。
+
+下一轮输入 $ 看有没有出现。没刷新就新开会话再查。看得到名字后还要做上面的小练习。打不开私有仓库时，也可把已经下载的完整目录交给 AI，核对后放到个人技能目录。无需安装就想先试？[复制验收和交接指令](../practices/delivery.md)，把技能名换成具体要求。
+
+## Matt 的技能怎么选
+
+[整套安装入口](https://github.com/mattpocock/skills#installation-30-second-setup) · [逐项查看来源和例句](development.md)
+
+> 请按 https://github.com/mattpocock/skills 的 Codex 安装说明检查插件。已经有插件就不要再装一份。列出能直接调用的、只有说明文件的和缺少的。选一个不写入的需求澄清例子试用，先别改项目配置。
+
+用一件事串起来。你说「资料总找不到」，从这里选当前需要的一步。
+
+1. **先问清楚**　[grilling](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/productivity/grilling/SKILL.md) 追问「从没存成功，还是忘了标题？」。[grill-with-docs](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/grill-with-docs/SKILL.md) 还会结合 [domain-modeling](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/domain-modeling/SKILL.md) 整理术语和决定。只想聊时先别让它写文档。
+2. **先看体验**　[research](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/research/SKILL.md) 查证据，[prototype](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/prototype/SKILL.md) 试两条路径。请另一位 AI 挑战最关键的假设。
+3. **确认后写清楚**　[setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/setup-matt-pocock-skills/SKILL.md) 约定待办放在哪里。[to-spec](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/to-spec/SKILL.md) 把决定写成需求说明。[to-tickets](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/to-tickets/SKILL.md) 拆成有先后顺序的任务。平时说的「转 Issue」在本机这版对应 to-tickets。两者可能直接发布，只要草稿就参考[模板](../templates.md)。
+4. **交接和开发**　用本手册的交接包。做新行为用 [tdd](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/tdd/SKILL.md) 先写能验证结果的测试。出错用 [diagnosing-bugs](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/diagnosing-bugs/SKILL.md) 找原因。反馈太多用 [triage](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/triage/SKILL.md) 分清优先级。
+5. **复核和交付**　[code-review](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/code-review/SKILL.md) 查代码风险，另做产品验收。[pr](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/pr/SKILL.md) 帮忙提交改动供评审，先确认允许发布。[handoff](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/productivity/handoff/SKILL.md) 留下接力信息，[retro](https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/retro/SKILL.md) 回顾实践。
+
+本机盘点版本 1.3.2。grill-with-docs、to-spec、to-tickets 在本机有文件，本次会话未直接列出。不能凭文件存在说已运行。上面的链接按本机版本定位，换版本先看实际名称。
+
+## 其他技能去哪里找
+
+- [unslop](https://github.com/heydamir/unslop) 改善界面细节。[Playwright](https://github.com/openai/skills/tree/main/skills/.curated/playwright) 让浏览器实际走流程。[screenshot](https://github.com/openai/skills/tree/main/skills/.curated/screenshot) 留下屏幕证据。把对应链接和页首指令一起发给 AI。
+- [飞书官方项目](https://github.com/larksuite/cli) 提供配套工具和安装说明。先确认账号和范围，试读一条自己的资料即可。[按场景找飞书技能](lark.md)
+- [OpenAI 技能库](https://github.com/openai/skills) · [技能使用说明](https://developers.openai.com/codex/skills/)。系统内置项先查本机。[设计与办公](workspace.md)里的插件随客户端和账号变化，无法确认独立 GitHub 地址的，请在插件目录里按名称找，先确认权限和费用。
+
+> 请查当前客户端里的 Google Drive 插件。能用就只读我指定的文件标题。找不到就告诉我安装入口，别代我扩大权限。

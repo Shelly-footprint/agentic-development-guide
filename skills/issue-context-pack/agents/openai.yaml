@@ -1,0 +1,3 @@
+interface:
+  display_name: "待办交接包"
+  short_description: "把一条已确认待办整理成其他 AI 能接手的最小材料，标明范围和停止条件"
