@@ -37,23 +37,27 @@ def inspect(project, details=False):
     discovered = 0
     for name in SKILLS:
         files = {p.resolve() for root in roots for p in [root/name/'SKILL.md'] if p.is_file()}
-        discovered += bool(files)
+        if files:
+            discovered += 1
         state = '未在常用目录发现，按需核对客户端清单'
-        if len(files) > 1:
+        warn = len(files) > 1
+        if warn:
             state = '同名多份，先核对加载来源'
         elif files:
-            entry = files.pop()
+            entry = next(iter(files))
             body = text(entry)
             state = '发现文件，需新会话试用'
             if not re.search(r'(?m)^name:\s*' + re.escape(name) + r'\s*$', body):
+                warn = True
                 state = '核对文件名、格式或读取权限'
             bundled = Path(__file__).resolve().parent.parent/'skills'/name
             if (bundled/'SKILL.md').is_file():
                 parts = [f.relative_to(bundled) for f in bundled.rglob('*')
                          if f.is_file() and f.suffix in {'.md', '.svg', '.yaml', '.py', '.cjs'}]
                 if any(not text(entry.parent/f) or text(bundled/f) != text(entry.parent/f) for f in parts):
+                    warn = True
                     state += '。和手册副本有差异，保留原件，先比较'
-        if details or (files and state != '发现文件，需新会话试用'):
+        if details or warn:
             print(name, state)
     if not details:
         if discovered:

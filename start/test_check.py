@@ -105,6 +105,21 @@ class CheckPracticeTest(unittest.TestCase):
         self.assertEqual(entry.read_text(encoding='utf-8'), body)
         self.assertEqual(list(self.project.iterdir()), [])
 
+    def test_non_matching_copy_stays_visible_in_summary(self):
+        start = self.root/'book'/'start'
+        start.mkdir(parents=True)
+        script = start/'check.py'
+        shutil.copyfile(CHECK, script)
+        for root, version in ((self.codex, 'old'), (start.parent, 'current')):
+            skill = root/'skills'/'project-start'
+            skill.mkdir(parents=True)
+            (skill/'SKILL.md').write_text('---\nname: project-start\n---\n' + version,
+                                           encoding='utf-8')
+        summary = self.run_check([], check=script)
+        self.assertEqual(summary.returncode, 0, summary.stderr)
+        self.assertIn('和手册副本有差异', summary.stdout)
+        self.assertNotIn('未在常用目录发现', summary.stdout)
+
     def test_task_alone_covers_another_article_and_the_scope(self):
         result = self.run_check(['--practice', 'example'])
         self.assertEqual(result.returncode, 0, result.stderr)
