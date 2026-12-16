@@ -14,6 +14,8 @@
 
 [直接调度多个 AI 完成开发](install.md#一条指令交给多个-ai) · 单独使用时也可只选下面一步。
 
+[七项自研技能怎样配合](chain.md) · [实际验证范围](evidence.md#七个技能怎样验证)
+
 ## 从想法到交付
 
 ### 先判断值不值得做
@@ -80,6 +82,6 @@
 
 2026-12-16 对照本机技能目录与当前会话清单。盘点时列出 **76 项**，含兼容别名和辅助技能，另有 **31 项**在本机找到说明文件但本轮未列出。两份同名 visualize 合并计数，另有 20 份素材模板单列。数字代表名称，不能当成已经试用的数量。
 
-原清单共 107 个名称。另收录四份仓库技能 [project-start](../skills/project-start/config.md)、 [product-acceptance](../skills/product-acceptance/SKILL.md)、[issue-context-pack](../skills/issue-context-pack/SKILL.md) 和 [agent-delivery](../skills/agent-delivery/SKILL.md)，合计收录 111 个名称。仓库提供技能与当前客户端已经安装分开统计。
+原清单共 107 个名称。另收录六份仓库技能 [product-evolution](../skills/product-evolution/SKILL.md)、[portable-to-agent-task](../skills/portable-to-agent-task/SKILL.md)、 [project-start](../skills/project-start/config.md)、 [product-acceptance](../skills/product-acceptance/SKILL.md)、[issue-context-pack](../skills/issue-context-pack/SKILL.md) 和 [agent-delivery](../skills/agent-delivery/SKILL.md)，合计收录 113 个名称。仓库提供技能与当前客户端已经安装分开统计。
 
 下次更新按同样方法查重。保留技能名、来源、场景、可复制指令、验证范围和权限提醒。新增工具先写「待验证」，能拿出结果再更新。换电脑或换 Agent 时重新确认清单。

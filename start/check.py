@@ -5,7 +5,7 @@ import os
 import re
 import shutil
 
-SKILLS = ('project-start', 'journey-review', 'issue-context-pack', 'product-acceptance', 'agent-delivery')
+SKILLS = ('product-evolution', 'portable-to-agent-task', 'project-start', 'journey-review', 'issue-context-pack', 'product-acceptance', 'agent-delivery')
 
 
 def text(path):

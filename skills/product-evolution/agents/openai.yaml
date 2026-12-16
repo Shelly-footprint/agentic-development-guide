@@ -1,0 +1,4 @@
+interface:
+  display_name: "看清新增需求的影响"
+  short_description: "沿着完整用户路径核对旧决定，找出新增需求会影响的功能和验收"
+  default_prompt: "请用 $product-evolution 检查这条新建议会改掉什么，先给差异和旧路径复测方法，不写入。"

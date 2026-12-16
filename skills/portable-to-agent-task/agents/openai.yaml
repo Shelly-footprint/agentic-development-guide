@@ -1,0 +1,4 @@
+interface:
+  display_name: "检查任务能否交接"
+  short_description: "拆完工作后检查旧单、授权和依赖，给出可以复核的交接清单"
+  default_prompt: "请用 $portable-to-agent-task 只预演这批待办，列出可复用项、阻塞原因和验收，不发布或派工。"

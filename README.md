@@ -4,6 +4,8 @@
 
 [第一次做项目，帮我准备好](skills/project-start/config.md) · [我遇到了问题](#遇到什么问题) · [找工具和技能](tools/README.md) · [看真实经历](notes/README.md)
 
+**旧项目又有新想法？** [让 AI 先找出不能改丢的部分](tools/choose.md#新需求会不会改坏旧体验) · [看七个技能如何配合](tools/chain.md)
+
 ## 不知道选哪个？把这段交给 AI
 
 ```text
@@ -25,6 +27,8 @@
 
 | 你现在的麻烦 | 让 AI 帮你做 |
 |---|---|
+| 新功能会不会影响旧用户 | [演练一次增量评审](tools/choose.md#新需求会不会改坏旧体验) |
+| 待办很多，怕重复做或拿错版本 | [先查哪些真的能动手](tools/choose.md#这批任务现在能开工吗) |
 | 刚装好开发助手，不知道下一步 | [检查项目，展开看配置](skills/project-start/config.md) |
 | 已经装了技能，AI 还是不会用 | [区分安装、项目设置和权限](tools/install.md#装完还要做什么) |
 | 还没讲清楚，AI 就开始写代码 | [先比较用户怎么用](tools/choose.md#动手前先试两条路) |
