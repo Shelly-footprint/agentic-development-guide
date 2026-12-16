@@ -1,5 +1,7 @@
 # 最佳实践与适用边界
 
+**手里有建议？** [把整段建议交给 AI 执行](automation.md)。手里有成品？[让 AI 验收](delivery.md)。第一次来没有材料？[先修一个离线小问题](../start/README.md)。
+
 [返回手册](../README.md) · [真实经历](../notes/README.md) · [工具选用](../tools/README.md)
 
 [体验验收、交接和进度](delivery.md) · [规则体检、费用和自动执行](automation.md)

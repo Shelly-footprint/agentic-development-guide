@@ -1,0 +1,105 @@
+"""Read local setup clues. --practice NEW_DIR creates only an isolated exercise."""
+import argparse
+from pathlib import Path
+import os
+import re
+import shutil
+
+SKILLS = ('journey-review', 'issue-context-pack', 'product-acceptance')
+
+
+def text(path):
+    try:
+        if path.is_file() and not path.is_symlink() and path.stat().st_size < 500000:
+            return path.read_text(encoding='utf-8', errors='replace')
+    except OSError:
+        pass
+    return ''
+
+
+def inspect(project):
+    home = Path.home()
+    codex = Path(os.getenv('CODEX_HOME') or home / '.codex')
+    print('只读检查。不会联网、上传资料、修改设置或验证登录。')
+    print('Git 命令', '找到' if shutil.which('git') else '未找到，可先做本地练习')
+    parents = [project]
+    for parent in project.parents:
+        if (parents[-1] / '.git').exists():
+            break
+        parents.append(parent)
+    if not (parents[-1] / '.git').exists():
+        parents = [project]
+        print('没有找到 Git 工作目录。不要把这里当成已同步的仓库。')
+    else:
+        print('找到 Git 目录。还要核对远端、分支和写入授权。')
+    roots = [codex / 'skills', home / '.agents/skills']
+    roots.extend(p / '.agents/skills' for p in parents)
+    for name in SKILLS:
+        files = {p.resolve() for root in roots for p in [root/name/'SKILL.md'] if p.is_file()}
+        state = '未在常用目录发现，直接把练习指令发给 AI'
+        if len(files) > 1:
+            state = '同名多份，先核对加载来源'
+        elif files:
+            entry = files.pop()
+            body = text(entry)
+            state = '发现文件，需新会话试用'
+            if not re.search(r'(?m)^name:\s*' + re.escape(name) + r'\s*$', body):
+                state = '核对文件名、格式或读取权限'
+            bundled = Path(__file__).resolve().parent.parent/'skills'/name
+            if (bundled/'SKILL.md').is_file():
+                parts = [f.relative_to(bundled) for f in bundled.rglob('*')
+                         if f.is_file() and f.suffix in {'.md', '.svg', '.yaml'}]
+                if any(not text(entry.parent/f) or text(bundled/f) != text(entry.parent/f) for f in parts):
+                    state += '。和手册副本有差异，保留原件，先比较'
+        print(name, state)
+    clues = []
+    for folder in [codex] + list(reversed(parents)):
+        for name in ('AGENTS.override.md', 'AGENTS.md'):
+            if text(folder/name).strip():
+                print('发现规则入口', '个人' if folder == codex else '项目', name)
+                if folder != codex:
+                    clues.append(text(folder/name))
+                break
+    for folder in parents:
+        for rel in ('CLAUDE.md', 'README.md', 'PROJECT_HANDOFF.md', 'docs/agents/issue-tracker.md'):
+            clues.append(text(folder/rel))
+    owners = {}
+    for body in clues:
+        for owner, repo in re.findall(r'github\.com/([\w.-]+)/([\w.-]+)', body):
+            owners.setdefault(re.sub(r'\.git$', '', repo.lower()), set()).add(owner.lower())
+    if any(len(s) > 1 for s in owners.values()):
+        print('同名仓库出现不同所有者。可能含历史引用。投递前用完整链接核对。')
+    for label, rel in [('待办位置', 'issue-tracker'), ('反馈标签', 'triage-labels'), ('术语和决定', 'domain')]:
+        found = any(text(folder/('docs/agents/' + rel + '.md')).strip() for folder in parents)
+        print(label, '有常见说明文件，需核实内容' if found else '未发现常见文件，检查项目是否另有约定')
+    print('下一步：先做离线练习。要用 Matt 工程技能时，把三项项目约定交给 AI 逐项复核。')
+
+
+def practice(out):
+    sample = Path(__file__).resolve().with_name('exercise.html')
+    if not sample.is_file():
+        raise SystemExit('请保留 start 整个文件夹，缺少 exercise.html。')
+    if out.exists() or out.is_symlink():
+        raise SystemExit('目录已存在，未覆盖。请选择一个新的练习目录。')
+    if not out.parent.is_dir():
+        raise SystemExit('请在已有目录下选择一个新的练习目录。')
+    out.mkdir(mode=0o700)
+    shutil.copyfile(sample, out/'before.html')
+    shutil.copyfile(sample, out/'work.html')
+    (out/'task.md').write_text(
+        '# 本地练习 · 找回收藏\n\n输入「海边」应找到正文提到海边的文章。'
+        '只修改 work.html，保留 before.html。先复现再改。'
+        '复测正文、原有标题搜索、无结果、清空四项。禁止联网或发布。\n', encoding='utf-8')
+    print('练习已创建。让 AI 打开 before.html 复现，再按 task.md 只修改 work.html。')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--project', type=Path, default=Path.cwd())
+    parser.add_argument('--practice', type=Path, metavar='NEW_DIR')
+    args = parser.parse_args()
+    if not args.project.is_dir():
+        parser.error('目标项目目录不存在。')
+    inspect(args.project.resolve())
+    if args.practice:
+        practice(args.practice)

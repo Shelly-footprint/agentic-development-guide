@@ -1,5 +1,7 @@
 # 今天想做什么？
 
+**不用先装齐。** [零基础先做练习](../start/README.md)。已有任务就挑下方一句，附上允许处理的文件。让 AI 先检查能否直接用，做完给可打开的结果。需要你登录时，它要指出在哪操作，等你完成后接着原任务验证。
+
 [安装地址与试用指令](install.md) · [产品验收与任务交接](../practices/delivery.md)
 
 [返回手册](../README.md) · [我和 AI 的协作约定](../collaboration/working-agreement.md) · [工具使用记录](evidence.md)

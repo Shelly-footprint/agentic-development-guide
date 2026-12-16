@@ -1,5 +1,7 @@
 # 开发技能怎么选
 
+**新项目先做什么？** 让 AI [检查项目 setup](../start/README.md#用-matt-的工程技能时先做项目-setup)。已有项目先读，缺什么再补。完成标志是它能准确说出一条反馈应该放在哪里。
+
 [工具首页](README.md) · [实际调用与验证](evidence.md) · [协作教程](../skills/journey-review/references/SOP.md)
 
 [安装地址和试用方法](install.md) · [交接和产品验收](../practices/delivery.md)

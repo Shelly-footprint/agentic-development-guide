@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>找回收藏 · 离线练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#16382e;font:17px/1.6 system-ui,sans-serif}
+main{width:min(100%,620px);margin:5vh auto;padding:24px}small{font-weight:bold;letter-spacing:.14em;color:#48685f}
+h1{font-size:34px;margin:12px 0 24px}label{display:block;margin-bottom:8px}div{display:flex;gap:8px}
+input,button{font:inherit;border-radius:9px;padding:12px;border:1px solid #6d877b}
+input{min-width:0;flex:1}button{background:#185141;color:white;cursor:pointer}
+ul{padding:0;list-style:none}li{border-top:1px solid #c8d3cb;padding:18px 0}strong{display:block;font-size:21px}
+p{font-size:15px;color:#456055}
+</style>
+<main>
+<small>离线练习　/　虚构资料</small>
+<h1>我的收藏</h1>
+<label for="search">还记得文章里的哪个词？</label>
+<div><input type="search" id="search" placeholder="输入关键词"><button type="button" id="clear">清空</button></div>
+<p id="status" role="status"></p>
+<ul>
+<li><strong>周末散步</strong>沿着海边的小路，看第一班渡船。</li>
+<li><strong>厨房笔记</strong>两颗番茄，做一碗热汤。</li>
+<li><strong>窗台上的春天</strong>薄荷长出了第一片新叶。</li>
+</ul>
+</main>
+<script>
+const edition = location.pathname.endsWith('/work.html') ? '修改副本' : '原版'
+document.title = edition + ' · 找回收藏'
+document.querySelector('small').textContent = edition + '　/　离线练习'
+const box = document.querySelector('#search')
+const rows = [...document.querySelectorAll('li')]
+function filter() {
+  const term = box.value.trim()
+  for (const row of rows) {
+    // 教学起点。练习任务见 task.md。
+    row.hidden = !row.querySelector('strong').textContent.includes(term)
+  }
+  const count = rows.filter(row => !row.hidden).length
+  document.querySelector('#status').textContent = count ? '共 ' + count + ' 篇' : '没找到，换个词试试。'
+}
+box.addEventListener('input', filter)
+document.querySelector('#clear').onclick = () => { box.value = ''; filter(); box.focus() }
+filter()
+</script>
+</html>
