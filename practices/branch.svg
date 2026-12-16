@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="484" viewBox="0 0 420 484" role="img" aria-labelledby="t d">
+  <title id="t">为什么先开分支</title>
+  <desc id="d">主线保留可用版本。分支上修搜索，测试失败留在分支。授权后发 PR，评审通过后再经确认合并。主线有变要复测。</desc>
+  <rect width="420" height="484" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="white">现在能用的版本在主线 main</text>
+    <path d="M28 60V395" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M23 393h10l-5 7z" fill="#478274"/>
+    <path d="M28 84H266V104" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M261 102h10l-5 7z" fill="#478274"/>
+    <rect x="130" y="109" width="272" height="75" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="266" y="137" font-size="18" font-weight="600" fill="#193d36">从最新主线开分支</text>
+    <text x="266" y="163" font-size="17" font-weight="450" fill="#34594f">在这里改正文搜索</text>
+    <text x="75" y="137" font-size="17" font-weight="600" fill="#193d36">旧版本</text>
+    <text x="75" y="161" font-size="17" font-weight="600" fill="#193d36">仍能用</text>
+    <path d="M266 184V201" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M261 198h10l-5 7z" fill="#478274"/>
+    <rect x="130" y="205" width="272" height="84" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="266" y="231" font-size="18" font-weight="600" fill="#764704">旧标题还能搜到吗？</text>
+    <text x="266" y="256" font-size="17" font-weight="450" fill="#704711">失败 → 留在分支返修</text>
+    <text x="266" y="278" font-size="17" font-weight="450" fill="#704711">通过 → 获准后发 PR</text>
+    <path d="M266 289V306" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M261 303h10l-5 7z" fill="#478274"/>
+    <rect x="130" y="310" width="272" height="69" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="266" y="336" font-size="18" font-weight="600" fill="#193d36">同事评审，确认可合并</text>
+    <text x="266" y="361" font-size="17" font-weight="450" fill="#34594f">主线有新变化，先复测</text>
+    <path d="M266 379V389H28" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="14" y="400" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="430" font-size="18" font-weight="600" fill="#124d42">合并后，主线才包含正文搜索</text>
+    <text x="210" y="471" font-size="17" font-weight="500" fill="#254f44">再打开主线，验证标题和正文都能搜。</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="483" viewBox="0 0 420 483" role="img" aria-labelledby="t d">
+  <title id="t">加一个分享按钮，会影响哪里</title>
+  <desc id="d">把新的家庭分享想法对照入口、旧记录、授权与撤回、版本、费用、原先承诺。未确认不改变旧行为。</desc>
+  <rect width="420" height="483" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="white">新建议   ·   把一篇收藏分享给家人</text>
+    <path d="M210 60V72H108V82M210 72H312V82" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 79h10l-5 7z" fill="#478274"/>
+    <path d="M307 79h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="86" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="113" font-size="18" font-weight="650" fill="#164e42">用户怎么走</text>
+    <text x="108" y="138" font-size="17" font-weight="450" fill="#324e49">从哪进入？</text>
+    <text x="108" y="163" font-size="17" font-weight="450" fill="#324e49">取消后回到哪？</text>
+    <rect x="218" y="86" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="113" font-size="18" font-weight="650" fill="#164e42">原有资料</text>
+    <text x="312" y="138" font-size="17" font-weight="450" fill="#324e49">旧标题还在吗？</text>
+    <text x="312" y="163" font-size="17" font-weight="450" fill="#324e49">历史会一起发吗？</text>
+    <path d="M108 183V199" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 196h10l-5 7z" fill="#478274"/>
+    <path d="M312 183V199" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M307 196h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="203" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="230" font-size="18" font-weight="650" fill="#164e42">权限与撤回</text>
+    <text x="108" y="255" font-size="17" font-weight="450" fill="#324e49">到底发给谁？</text>
+    <text x="108" y="280" font-size="17" font-weight="450" fill="#324e49">撤回后还能看吗？</text>
+    <rect x="218" y="203" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="230" font-size="18" font-weight="650" fill="#164e42">成本与同步</text>
+    <text x="312" y="255" font-size="17" font-weight="450" fill="#324e49">重试会再发吗？</text>
+    <text x="312" y="280" font-size="17" font-weight="450" fill="#324e49">会再扣一次费吗？</text>
+    <path d="M108 300v12H312v-12M210 312V323" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 320h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="327" width="392" height="75" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="355" font-size="18" font-weight="600" fill="#744314">你决定分享范围，未确认就保留原行为</text>
+    <text x="210" y="383" font-size="17" font-weight="450" fill="#704711">选一篇 ≠ 默认分享全部历史</text>
+    <path d="M210 402V417" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 414h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="421" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="451" font-size="18" font-weight="600" fill="#124d42">复测新旧两条路   ·   能分享，也能拒绝</text>
+  </g>
+</svg>

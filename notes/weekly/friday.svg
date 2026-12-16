@@ -1,19 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="424" height="440" viewBox="0 0 424 440" role="img" aria-label="周五，一条经验从哪里来？">
-<title>周五，一条经验从哪里来？</title>
-<rect width="424" height="440" rx="18" fill="#f4f6f3"/>
-<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">周五，一条经验从哪里来？</text>
-<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#176651"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
-<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">看证据</text>
-<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">回看上次试验，这周有什么新发现？</text>
-<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#176651"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
-<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">去掉私人信息</text>
-<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">按主题补进本周笔记，保留手写内容。</text>
-<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#176651"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
-<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">放到合适的地方</text>
-<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">方法进实践页，工具进索引，图跟着讲解。</text>
-<circle cx="37" cy="339" r="17" fill="#176651"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
-<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">核对后再保存</text>
-<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">检查权限和链接，打开已发布的内容。</text>
-<path stroke="#cbdbd4" d="M18 391h388"/><text x="20" y="422" fill="#176651" font-size="16" font-weight="600">成功就给你链接。失败就私下说明原因。</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="545" viewBox="0 0 420 545" role="img" aria-labelledby="t d">
+  <title id="t">周五，哪些经验值得带进下周</title>
+  <desc id="d">先检查上次结果和本周证据，脱敏查重，区分一次经历、稳定做法和自动化候选，核对周记，下一轮复验。</desc>
+  <rect width="420" height="545" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="white">上次的办法有用吗？先找实际证据</text>
+    <path d="M210 60V76" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 73h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="80" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="110" font-size="18" font-weight="600" fill="#124d42">去掉私密信息，查本周是否已经记过</text>
+    <path d="M210 126V138H108V148M210 138H312V148" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 145h10l-5 7z" fill="#478274"/>
+    <path d="M307 145h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="152" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="179" font-size="18" font-weight="650" fill="#164e42">只遇到一次</text>
+    <text x="108" y="204" font-size="17" font-weight="450" fill="#324e49">写一条实践笔记</text>
+    <text x="108" y="229" font-size="17" font-weight="450" fill="#324e49">留下一句可复用的话</text>
+    <rect x="218" y="152" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="179" font-size="18" font-weight="650" fill="#164e42">同类任务反复遇到</text>
+    <text x="312" y="204" font-size="17" font-weight="450" fill="#324e49">先找已有方法</text>
+    <text x="312" y="229" font-size="17" font-weight="450" fill="#324e49">比较效果和代价</text>
+    <path d="M108 249v12H312v-12M210 261V272" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 269h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="276" width="392" height="103" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="304" font-size="18" font-weight="600" fill="#734708">有证据再决定要留下什么</text>
+    <text x="210" y="333" font-size="17" font-weight="500" fill="#724209">重复说的话 → 模板　固定动作 → 脚本</text>
+    <text x="210" y="359" font-size="17" font-weight="500" fill="#724209">需要判断 → 技能建议，确认后再改行为</text>
+    <path d="M210 379V393" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 390h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="397" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="427" font-size="18" font-weight="600" fill="#124d42">回读同一篇周记，给你链接或失败原因</text>
+    <path d="M210 443V457" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 454h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="461" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="491" font-size="18" font-weight="600" fill="white">下次用同类任务重试，再决定留不留</text>
+    <text x="210" y="531" font-size="17" font-weight="500" fill="#255346">没有新证据就跳过，不补造记录。</text>
+  </g>
 </svg>

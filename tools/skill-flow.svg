@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="902" viewBox="0 0 420 902" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="982" viewBox="0 0 420 982" role="img" aria-labelledby="title desc">
   <title id="title">从想法到验收，七个技能怎么配合</title>
-  <desc id="desc">按需检查环境。新产品比较路径，已有产品核对原决定。你确认方案后，先查旧单再拟需求和待办草稿。核准范围再查版本与依赖。有授权才交接、执行。独立验收后由你试用和决定，复盘进入下一轮。已有版本可直接验收。</desc>
-  <rect width="420" height="902" rx="18" fill="#f4f7f5"/>
+  <desc id="desc">按需检查环境。新产品比较路径，已有产品先核对原决定，需要比方案时把差异交给左边。你确认方案后，先查旧单再拟需求和待办草稿。核准范围再查版本与依赖。未核实就留在草稿。有授权才执行。独立验收后由你试用和决定，复盘进入下一轮。已有版本可直接验收。</desc>
+  <rect width="420" height="982" rx="18" fill="#f4f7f5"/>
   <g font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
     <rect x="14" y="14" width="392" height="69" rx="11" fill="#124d42" stroke="#124d42"/>
     <text x="210" y="42" font-size="21" font-weight="600" fill="#ffffff">你说想做什么</text>
@@ -17,7 +17,12 @@
     <text x="312" y="140" font-size="19" font-weight="600" fill="#163e37">改已有产品</text>
     <text x="312" y="166" font-size="17" font-weight="450" fill="#264d46">先查旧承诺和影响</text>
     <text x="312" y="191" font-size="17" font-weight="600" fill="#106052">product-evolution</text>
-    <path d="M108 207v14H312v-14M210 221v10" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <path d="M376 207V243H44V213" fill="none" stroke="#246755" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+    <path d="M39 215h10l-5 -8z" fill="#246755"/>
+    <text x="210" y="233" font-size="17" font-weight="550" fill="#124d42">要比方案？带着旧约定交给左边</text>
+    <path d="M22 205V275H398V205M210 275v10" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
+    <text x="210" y="267" font-size="17" font-weight="500" fill="#374e48">准备好可选方案</text>
+    <g transform="translate(0 54)">
     <path d="M205 230h10l-5 7z" fill="#478274"/>
     <rect x="35" y="237" width="350" height="42" rx="11" fill="#fff1d8" stroke="#e6c486"/>
     <text x="210" y="265" font-size="18" font-weight="600" fill="#724209">你选方案，决定先做什么</text>
@@ -32,10 +37,13 @@
     <text x="210" y="405" font-size="18" font-weight="600" fill="#724209">你确认范围和验收标准</text>
     <path d="M210 419V432" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
     <path d="M205 430h10l-5 7z" fill="#478274"/>
-    <rect x="35" y="437" width="350" height="85" rx="11" fill="#fff" stroke="#bbd5cc"/>
+    <rect x="35" y="437" width="350" height="111" rx="11" fill="#fff" stroke="#bbd5cc"/>
     <text x="210" y="461" font-size="19" font-weight="600" fill="#163e37">复核版本、重复和依赖</text>
     <text x="210" y="486" font-size="17" font-weight="600" fill="#136351">portable-to-agent-task</text>
     <text x="210" y="509" font-size="17" font-weight="450" fill="#374e48">项目有 to-agent-task 时优先用它</text>
+    <text x="210" y="533" font-size="17" font-weight="550" fill="#8b4409">没核实 → 留草稿，先不派工</text>
+    </g>
+    <g transform="translate(0 80)">
     <path d="M210 522V535" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
     <path d="M205 533h10l-5 7z" fill="#478274"/>
     <rect x="35" y="540" width="350" height="62" rx="11" fill="#fff" stroke="#bbd5cc"/>
@@ -59,5 +67,6 @@
     <path d="M205 833h10l-5 7z" fill="#478274"/>
     <rect x="14" y="840" width="392" height="47" rx="11" fill="#124d42" stroke="#124d42"/>
     <text x="210" y="870" font-size="18" font-weight="600" fill="#fff">真实反馈 → 周五复盘 → 下一轮改进</text>
+    </g>
   </g>
 </svg>

@@ -1,0 +1,92 @@
+"""Offline structure checks. Human-readable meaning still needs a cold read."""
+from pathlib import Path
+import re
+import unittest
+from unicodedata import east_asian_width
+from urllib.parse import unquote, urlsplit
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)]+)\)')
+FENCE = re.compile(r'^```[^\n]*\n(.*?)^```[ \t]*$', re.M | re.S)
+
+
+def documents():
+    return {p.resolve(): p.read_text(encoding='utf-8')
+            for p in ROOT.rglob('*.md')
+            if not any(a.startswith('.') for a in p.relative_to(ROOT).parts)}
+
+
+def anchors(body):
+    # Only the heading styles used here. Check exact GitHub rendering separately.
+    for title in re.findall(r'^#+ (.*)', FENCE.sub('', body), re.M):
+        yield re.sub(r'[^\w\- ]', '', title.lower()).replace(' ', '-')
+
+
+class Handbook(unittest.TestCase):
+    def test_reader_can_reach_every_page_and_follow_local_links(self):
+        pages = documents()
+        visited = set()
+        pending = [ROOT / 'README.md']
+        while pending:
+            current = pending.pop()
+            if current in visited:
+                continue
+            visited.add(current)
+            for _, _, href in LINK.findall(FENCE.sub('', pages[current])):
+                url = urlsplit(href)
+                if url.scheme or url.netloc:
+                    continue
+                path = (current.parent / unquote(url.path)).resolve() if url.path else current
+                with self.subTest(page=current.name, href=href):
+                    self.assertIn(ROOT, path.parents)
+                    self.assertTrue(path.is_file())
+                    if path in pages:
+                        if url.fragment:
+                            self.assertIn(unquote(url.fragment), set(anchors(pages[path])))
+                        pending.append(path)
+        self.assertEqual(set(pages), visited)
+
+    def test_inline_figures_survive_edits(self):
+        embedded = set()
+        for page, body in documents().items():
+            for image, alt, href in LINK.findall(FENCE.sub('', body)):
+                if not image:
+                    continue
+                with self.subTest(page=page.name, figure=href):
+                    self.assertTrue(alt.strip())
+                    if href.endswith('.svg') and not urlsplit(href).scheme:
+                        figure = (page.parent / href).resolve()
+                        embedded.add(figure)
+                        root = ET.parse(figure).getroot()
+                        self.assertTrue(root.findtext('{*}title'))
+                        self.assertTrue(any(t.text for t in root.iter('{http://www.w3.org/2000/svg}text')))
+        self.assertEqual(embedded, set(ROOT.rglob('*.svg')))
+        # Catch removal of both a diagram and its reference.
+        for topic in ('flow', 'roles', 'start', 'branch', 'change', 'paths',
+                      'team', 'decisions', 'friday', 'skill-flow'):
+            self.assertIn(topic, {p.stem for p in embedded})
+
+    def test_copying_a_template_does_not_require_the_next_paragraph(self):
+        body = (ROOT / 'templates.md').read_text(encoding='utf-8')
+        cards = re.split(r'^## \d+\s+', body, flags=re.M)[1:]
+        self.assertGreaterEqual(len(cards), 6)
+        for card in cards:
+            with self.subTest(card=card.splitlines()[0]):
+                prompt = FENCE.search(card)
+                self.assertIsNotNone(prompt)
+                self.assertNotRegex(prompt.group(1), '下方清单|下面的清单|上述步骤|上一段')
+                example = card[prompt.end():].split('<details>')[0]
+                self.assertIn('虚构', example)
+                self.assertTrue(example.strip())
+
+    def test_text_examples_and_folds(self):
+        for page, body in documents().items():
+            with self.subTest(page=str(page.relative_to(ROOT))):
+                self.assertEqual(body.count('<details>'), body.count('</details>'))
+                self.assertEqual(body.count('<details>'), body.count('<summary>'))
+                self.assertNotIn('```', FENCE.sub('', body))
+                for block in re.findall(r'^```text\n(.*?)^```', body, re.S | re.M):
+                    for line in block.splitlines():
+                        # Conservative estimate for narrow screens. Confirm in browser too.
+                        self.assertLessEqual(sum(2 if east_asian_width(c) in ('W', 'F') else 1 for c in line), 34, line)

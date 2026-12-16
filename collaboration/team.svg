@@ -1,19 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="424" height="440" viewBox="0 0 424 440" role="img" aria-label="我来判断，AI 帮我把事做完">
-<title>我来判断，AI 帮我把事做完</title>
-<rect width="424" height="440" rx="18" fill="#f4f6f3"/>
-<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">我来判断，AI 帮我把事做完</text>
-<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#176651"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
-<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">我说清目标</text>
-<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">要解决什么，哪些事先不要做。</text>
-<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#176651"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
-<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">AI 给方案，我选方向</text>
-<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">另一位评审者先找漏洞，再由我取舍。</text>
-<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#176651"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
-<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">AI 执行，换人检查</text>
-<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">只做已确认的部分，复测保留证据。</text>
-<circle cx="37" cy="339" r="17" fill="#176651"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
-<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">我试用，决定是否交付</text>
-<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">有问题就修复，再按原步骤试一次。</text>
-<path stroke="#cbdbd4" d="M18 391h388"/><text x="20" y="422" fill="#176651" font-size="16" font-weight="600">周五回顾，留下下次还能用的方法。</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="515" viewBox="0 0 420 515" role="img" aria-labelledby="t d">
+  <title id="t">谁来判断，谁负责跟进</title>
+  <desc id="d">主 AI 统筹并请独立 AI 找盲点。你只决定方向、授权、验收和发布。分歧回到证据，不能联络时留下可恢复进度。</desc>
+  <rect width="420" height="515" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="#784508">你给场景，划清这次允许做什么</text>
+    <path d="M210 60V75" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 72h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="79" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="109" font-size="18" font-weight="600" fill="white">主 AI 复述目标，找旧决定和证据</text>
+    <path d="M210 125V137H108V147M210 137H312V147" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 144h10l-5 7z" fill="#478274"/>
+    <path d="M307 144h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="151" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="178" font-size="18" font-weight="650" fill="#164e42">主 AI 给方案</text>
+    <text x="108" y="203" font-size="17" font-weight="450" fill="#324e49">推荐哪条路？</text>
+    <text x="108" y="228" font-size="17" font-weight="450" fill="#324e49">代价是什么？</text>
+    <rect x="218" y="151" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="178" font-size="18" font-weight="650" fill="#164e42">另一位先挑错</text>
+    <text x="312" y="203" font-size="17" font-weight="450" fill="#324e49">哪些人会被漏掉？</text>
+    <text x="312" y="228" font-size="17" font-weight="450" fill="#324e49">怎样推翻假设？</text>
+    <path d="M108 248v12H312v-12M210 260V270" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 267h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="274" width="392" height="46" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="304" font-size="18" font-weight="600" fill="#784508">你选方向和范围，授权后再做</text>
+    <path d="M210 320V335" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 332h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="339" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="369" font-size="18" font-weight="600" fill="#124d42">AI 执行并自测 → 换人独立复核</text>
+    <path d="M210 385V400" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 397h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="404" width="392" height="46" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="434" font-size="18" font-weight="600" fill="#784508">你试用，决定返修还是交付</text>
+    <text x="210" y="478" font-size="17" font-weight="500" fill="#255346">卡住就留下证据和接手位置。</text>
+    <text x="210" y="502" font-size="17" font-weight="500" fill="#255346">周五看效果，再决定哪些方法值得保留。</text>
+  </g>
 </svg>

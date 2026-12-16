@@ -1,19 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="424" height="452" viewBox="0 0 424 452" role="img" aria-label="你定目标，主 Agent 按需要分工">
-<title>你定目标，主 Agent 按需要分工</title>
-<rect width="424" height="452" rx="18" fill="#f4f6f3"/>
-<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">你定目标，主 Agent 按需要分工</text>
-<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#365679"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
-<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">产品评审</text>
-<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">找一个能推翻计划的反例。</text>
-<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#365679"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
-<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">界面设计</text>
-<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">同一个任务，比较两种操作路径。</text>
-<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#365679"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
-<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">开发执行</text>
-<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">实现已确认的范围，并自己先测一遍。</text>
-<circle cx="37" cy="339" r="17" fill="#365679"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
-<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">独立验收</text>
-<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">从头试用，记录失败步骤和没测的部分。</text>
-<path stroke="#cbdbd4" d="M18 403h388"/><text x="20" y="434" fill="#176651" font-size="16" font-weight="600">主 Agent 汇总分歧，最后由你决定。</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="526" viewBox="0 0 420 526" role="img" aria-labelledby="t d">
+  <title id="t">主 AI 怎么分工，谁判断能否交付</title>
+  <desc id="d">你给目标，主 AI 分配工作。产品评审找反例，界面设计比较路径，开发者自测，独立验收另取证据。主 AI 汇总，你做决定。</desc>
+  <rect width="420" height="526" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="#784508">你给目标和限制，决定要解决什么</text>
+    <path d="M210 60V76" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 73h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="80" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="110" font-size="18" font-weight="600" fill="white">主 AI 规划、分工，交出同一份目标</text>
+    <path d="M210 126V138H108V148M210 138H312V148" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 145h10l-5 7z" fill="#478274"/>
+    <path d="M307 145h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="152" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="179" font-size="18" font-weight="650" fill="#164e42">产品评审</text>
+    <text x="108" y="204" font-size="17" font-weight="450" fill="#324e49">找反例</text>
+    <text x="108" y="229" font-size="17" font-weight="450" fill="#324e49">真是搜索的问题？</text>
+    <rect x="218" y="152" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="179" font-size="18" font-weight="650" fill="#164e42">界面设计</text>
+    <text x="312" y="204" font-size="17" font-weight="450" fill="#324e49">试两种入口</text>
+    <text x="312" y="229" font-size="17" font-weight="450" fill="#324e49">先搜还是先翻？</text>
+    <path d="M108 249v12H312v-12M210 261V271" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 268h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="275" width="392" height="46" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="210" y="305" font-size="18" font-weight="600" fill="#784508">你选方案并确认范围后再开发</text>
+    <path d="M210 321V333H108V343M210 333H312V343" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 340h10l-5 7z" fill="#478274"/>
+    <path d="M307 340h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="347" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="374" font-size="18" font-weight="650" fill="#164e42">执行者</text>
+    <text x="108" y="399" font-size="17" font-weight="450" fill="#324e49">实现并自测</text>
+    <text x="108" y="424" font-size="17" font-weight="450" fill="#324e49">交版本与未测项</text>
+    <rect x="218" y="347" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="374" font-size="18" font-weight="650" fill="#164e42">独立验收者</text>
+    <text x="312" y="399" font-size="17" font-weight="450" fill="#324e49">只拿目标和版本</text>
+    <text x="312" y="424" font-size="17" font-weight="450" fill="#324e49">另找失败证据</text>
+    <path d="M108 444v12H312v-12M210 456V466" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 463h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="470" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="500" font-size="18" font-weight="600" fill="white">主 AI 汇总分歧 → 你定交付或返修</text>
+  </g>
 </svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="399" viewBox="0 0 420 399" role="img" aria-labelledby="t d">
+  <title id="t">同一个目标，两条找回路径</title>
+  <desc id="d">同一批收藏，A 从关键词搜海边，B 按昨天翻最近收藏。两条路径都必须打开原文，找不到时可以退回。</desc>
+  <rect width="420" height="399" rx="17" fill="#f3f7f5"/>
+  <g font-family="system-ui,PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" text-anchor="middle">
+    <rect x="14" y="14" width="392" height="46" rx="11" fill="#124d42" stroke="#124d42"/>
+    <text x="210" y="44" font-size="18" font-weight="600" fill="white">请找到昨天那篇写海边的文章</text>
+    <path d="M210 60V72H108V82M210 72H312V82" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 79h10l-5 7z" fill="#478274"/>
+    <path d="M307 79h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="86" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="108" y="113" font-size="18" font-weight="650" fill="#164e42">A  还记得关键词</text>
+    <text x="108" y="138" font-size="17" font-weight="450" fill="#324e49">输入「海边」</text>
+    <text x="108" y="163" font-size="17" font-weight="450" fill="#324e49">凭正文片段辨认</text>
+    <rect x="218" y="86" width="188" height="97" rx="11" fill="#ffffff" stroke="#b6d2c8"/>
+    <text x="312" y="113" font-size="18" font-weight="650" fill="#164e42">B  只记得时间</text>
+    <text x="312" y="138" font-size="17" font-weight="450" fill="#324e49">打开最近收藏</text>
+    <text x="312" y="163" font-size="17" font-weight="450" fill="#324e49">翻到昨天的列表</text>
+    <path d="M108 183V200" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M103 197h10l-5 7z" fill="#478274"/>
+    <path d="M312 183V200" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M307 197h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="204" width="188" height="72" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="108" y="231" font-size="18" font-weight="650" fill="#164e42">没有结果？</text>
+    <text x="108" y="256" font-size="17" font-weight="450" fill="#324e49">保留原词，能改搜</text>
+    <rect x="218" y="204" width="188" height="72" rx="11" fill="#fff1d8" stroke="#e9c284"/>
+    <text x="312" y="231" font-size="18" font-weight="650" fill="#164e42">点错文章？</text>
+    <text x="312" y="256" font-size="17" font-weight="450" fill="#324e49">返回昨天的位置</text>
+    <path d="M108 276v12H312v-12M210 288V298" fill="none" stroke="#478274" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M205 295h10l-5 7z" fill="#478274"/>
+    <rect x="14" y="302" width="392" height="46" rx="11" fill="#dfefe8" stroke="#bfdcd1"/>
+    <text x="210" y="332" font-size="18" font-weight="600" fill="#124d42">共同终点   ·   能独立打开正确原文</text>
+    <text x="210" y="378" font-size="17" font-weight="500" fill="#244c43">观察第一步、第一次求助和是否找到。</text>
+  </g>
+</svg>

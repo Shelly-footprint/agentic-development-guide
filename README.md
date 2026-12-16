@@ -1,12 +1,17 @@
 # AI 开发实践工具箱
 
-**说出你想做的事，让 AI 找工具、动手、验证。** 你来判断结果好不好用。
+**给 AI 一个目标，你只在关键处做决定。** 先点最像你现在处境的那一项。
 
-[第一次做项目，帮我准备好](skills/project-start/config.md) · [我遇到了问题](#遇到什么问题) · [找工具和技能](tools/README.md) · [看真实经历](notes/README.md)
+| 我现在想做什么 | 点进去能拿到什么 |
+|---|---|
+| [第一次开始](skills/project-start/config.md) | 一段开工指令，AI 带你配置 |
+| [现有产品要加功能](practices/README.md#加一个功能会动到哪里) | 一张图看新要求会不会改掉旧承诺 |
+| [我只负责验收，先不发给同事](tools/chain.md#只验收不改代码) | 试用步骤和一条写好的反馈 |
+| [换人继续做](collaboration/updates.md#换人交接卡) | 接手人不用翻聊天也能复述下一步 |
 
-[看七个技能如何配合](tools/chain.md) · [我只负责验收，先不发给同事](tools/chain.md#只验收不改代码) · [我装的技能同事能用吗](tools/chain.md#我装了技能同事也能用吗)
+[看七个技能如何配合](tools/chain.md) · [我装的技能同事能用吗](tools/chain.md#我装了技能同事也能用吗) · [按问题看图](#按问题看图)
 
-**旧项目又有新想法？** [让 AI 先找出不能改丢的部分](tools/choose.md#新需求会不会改坏旧体验)
+[找工具和技能](tools/README.md) · [看真实经历](notes/README.md) · [我遇到了问题](#遇到什么问题)
 
 ## 不知道选哪个？把这段交给 AI
 
@@ -24,6 +29,23 @@
 ```
 
 把第一行换成自己的话，再附上[这份工具箱](https://github.com/Shelly-footprint/agentic-development-guide)或对应技能文件夹。仓库是私有的，没权限时只分享你有权提供的那部分。
+
+## 按问题看图
+
+同一件小事贯穿不同页面。用户记得文章里有「海边」，却忘了标题。先看你卡在了哪一步。
+
+| 想弄清的事 | 看这里 |
+|---|---|
+| **准备** · 装完为什么还不能用？ | [安装、项目设置和实际验证](tools/install.md#装完还要做什么) |
+| **规划** · 做错方向怎么办？ | [从想法到交付，四次由人决定](skills/journey-review/references/SOP.md#完整开发流程) |
+| **设计** · 两版除了颜色还有什么区别？ | [搜关键词，还是翻最近记录](practices/README.md#两条路怎么比) |
+| **协作** · 谁提建议，谁能拍板？ | [人和 AI 怎么分工](collaboration/working-agreement.md#一张图看懂我们怎么配合) · [主 AI 怎样分配工作](skills/journey-review/references/SOP.md#谁负责什么) |
+| **改代码** · 为什么不在正式版直接改？ | [分支、评审和合并](practices/delivery.md#为什么先开分支) |
+| **等结果** · AI 还在做还是停了？ | [查看进度与恢复工作](practices/delivery.md#长任务去哪里看) |
+| **省费用** · 什么时候值得分工？ | [比较做法和返工成本](practices/automation.md#什么时候值得分工) |
+| **复盘** · 怎么把踩坑变成下一次的工具？ | [决定留笔记、做脚本还是写技能](notes/weekly/README.md#周五怎么整理) |
+
+想直接照着做，打开[六条能单独复制的指令和填好的例子](templates.md)。
 
 ## 遇到什么问题
 
@@ -55,15 +77,6 @@
 
 ## 一条经验怎样变成 AI 能用的工具
 
-```text
-实际卡点 → 试一种办法
-              ↓
-        复验效果与代价
-              ↓
-   留为案例 / 改现有工具
-       / 做新技能或脚本
-              ↓
-        下次任务再验证
-```
+换人时总要重讲背景。先留一份[有实际结果的交接示例](practices/delivery.md#怎么让下一位-ai-接手)，反复漏掉授权和版本，再把这些判断交给[交接技能](tools/choose.md#让下一位接着做)。下次换人，看他能不能不翻聊天就说出第一步和不能做的事。
 
-例如，换人时总要重讲背景，后来把目标、已确认决定和验收方法整理成了[交接技能](tools/choose.md#让下一位接着做)。[看实践记录](notes/README.md) · [周五怎么选值得改的事](notes/weekly/README.md)
+[真实经历](notes/README.md) · [周五如何判断效果](notes/weekly/README.md) · [协作约定如何更新](collaboration/updates.md) · [手册如何维护与试读](AGENTS.md)
