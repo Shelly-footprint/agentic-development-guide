@@ -1,8 +1,21 @@
-# Agentic 开发入门
+# Agentic 开发实践手册
 
 一本写给第一次与 AI 合作做产品的人的实践教程。你来判断什么值得做，AI 帮你调研、规划、试做和验证。可以独自练习，也可以邀请同事分别扮演主笔、评审者和体验者。
 
 **[开始学习 · 十步协作教程](skills/journey-review/references/SOP.md)**　·　[复制工作模板](templates.md)　·　[给 AI 的可选技能](skills/journey-review/SKILL.md)
+
+## 按现在想做的事找材料
+
+| 我想做什么 | 从这里开始 |
+| --- | --- |
+| 组织第一轮人机协作 | [十步教程](skills/journey-review/references/SOP.md) · [六份工作模板](templates.md) |
+| 学习实践中有效的方法 | [最佳实践与适用边界](practices/README.md) |
+| 回顾真实经历，看看什么有效、哪里踩坑 | [开发实践笔记](notes/README.md) |
+| 选设计、开发和测试工具 | [工具与 Skill 选用指南](tools/README.md) |
+| 让 AI 帮忙评审产品路径 | [可复用的 journey-review 技能](skills/journey-review/SKILL.md) |
+| 做社媒 SEO、电商获客或短视频转小游戏 | [独立的 marketing 技能库](https://github.com/Shelly-footprint/marketing)（需相应权限） |
+
+遇到值得复用的经验，先写进实践笔记。能够说清适用条件和验证方法后，再整理到最佳实践。反复使用的指令可以做成 Skill，重复操作可以做成小工具。具体业务材料留在所属仓库。
 
 ## 第一次练习，15 分钟
 
@@ -21,4 +34,4 @@
 
 无需安装工具即可阅读。使用 Codex 时也可把整个 `skills/journey-review` 文件夹复制到用户技能目录，保留 references 子目录。若已有同名技能，先比较差异并备份，避免覆盖本地修改。在新会话输入「用 $journey-review 评审我的想法，只给计划，先别发布」。使用其他 AI 时直接粘贴教程里的指令。
 
-教程中的案例均为虚构练习，不包含真实业务数据。
+十步教程使用虚构练习。实践笔记来自真实协作，已去掉具体业务和个人信息。
