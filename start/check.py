@@ -5,7 +5,7 @@ import os
 import re
 import shutil
 
-SKILLS = ('journey-review', 'issue-context-pack', 'product-acceptance')
+SKILLS = ('journey-review', 'issue-context-pack', 'product-acceptance', 'agent-delivery')
 
 
 def text(path):
@@ -48,7 +48,7 @@ def inspect(project):
             bundled = Path(__file__).resolve().parent.parent/'skills'/name
             if (bundled/'SKILL.md').is_file():
                 parts = [f.relative_to(bundled) for f in bundled.rglob('*')
-                         if f.is_file() and f.suffix in {'.md', '.svg', '.yaml'}]
+                         if f.is_file() and f.suffix in {'.md', '.svg', '.yaml', '.py', '.cjs'}]
                 if any(not text(entry.parent/f) or text(bundled/f) != text(entry.parent/f) for f in parts):
                     state += '。和手册副本有差异，保留原件，先比较'
         print(name, state)

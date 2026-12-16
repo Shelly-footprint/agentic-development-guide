@@ -6,27 +6,63 @@
 
 ## 装完还要做什么？
 
-- **本手册三个技能**　不用另跑项目 setup。请 AI 查实际清单，再用一条假任务试一次。只显示名字还不够。
+- **本手册四个技能**　不用另跑项目 setup。请 AI 查实际清单，再用一条假任务试一次。只显示名字还不够。
 - **Matt 工程技能**　安装后每个项目先检查一次 [setup 三项](../start/README.md#用-matt-的工程技能时先做项目-setup)。先读配置再补缺项。已有项目不重复初始化。
 - **需要账号的工具**　AI 先只读试指定样本。遇到登录或权限选择，由本人操作，完成后 AI 重试原动作。装技能不会自动获得账号权限。
 
 [没有装任何技能？先跑一轮离线练习](../start/README.md)
 
-## 本手册的三个技能
+## 本手册的四个技能
 
 点名字能看到完整文件夹。私有仓库需要读取权限。给其他人用时，只分享有权分享的文件。可以把整个技能文件夹交给对方，无需开放整本手册。
 
 - [journey-review](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/journey-review)　**动手前评计划**。试说「用 $journey-review 比较两种找回文章的办法。只给计划。」
 - [issue-context-pack](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/issue-context-pack)　**换人前做交接**。试说「用 $issue-context-pack 把我附的待办整理给下一位 AI。没有批准的标出来，只给草稿。」
 - [product-acceptance](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/product-acceptance)　**做完后验体验**。试说「用 $product-acceptance 看这张首页截图。告诉我新手怎么开始，哪些还得实际点一下才知道。」
+- [agent-delivery](https://github.com/Shelly-footprint/agentic-development-guide/tree/main/skills/agent-delivery)　**把一件事交付到底**。主 Agent 规划，DSH 执行，另一位 AI 独立验收。安装技能不会自动开通 DSH 或后台服务。
 
-**想一次装好这三项，复制下面一段。**
+**想一次装好这四项，复制下面一段。**
 
-> 请用 $skill-installer 从 GitHub 的 Shelly-footprint/agentic-development-guide 仓库 main 分支安装 skills/journey-review、skills/issue-context-pack 和 skills/product-acceptance。跳过已装的，保留整个目录。打不开私有仓库请说清缺哪种访问，不要让我把密码贴出来。安装后逐一核对。
+> 请用 $skill-installer 从 GitHub 的 Shelly-footprint/agentic-development-guide 仓库 main 分支安装 skills/journey-review、skills/issue-context-pack、skills/product-acceptance 和 skills/agent-delivery。跳过已装的，保留整个目录。打不开私有仓库请说清缺哪种访问，不要让我把密码贴出来。安装后逐一核对。
 
 下一轮输入 $ 看有没有出现。没刷新就新开会话再查。看得到名字后还要做上面的小练习。打不开私有仓库时，也可把已经下载的完整目录交给 AI，核对后放到个人技能目录。安装器提示 404 时，让 AI 先核对地址和读取权限。能通过已授权连接器读取时，逐文件核对本地副本，保留文件夹结构再安装。不要公开仓库或粘贴令牌。
 
 无需安装就想先试？[复制验收和交接指令](../practices/delivery.md)，把技能名换成具体要求。
+
+## 一条指令交给多个 AI
+
+**先练习派工，暂不调用 DSH。** 把[第一堂练习](../start/README.md)的两份网页放进练习目录，发下面一段话给 AI。
+
+```text
+用 $agent-delivery 预演派工。
+把本地练习里的搜索问题
+整理成最小交接包。
+只在临时目录准备候选副本。
+不要启动 DSH，不发布。
+给我看会交出哪些文件、
+谁来验、什么时候停。
+```
+
+只应看到必要的练习文件和任务说明。如果出现私人记录、账号或真实项目资料，先让 AI 缩小范围。
+
+**准备好实际运行时再发第二段。** 这一步会让 DSH 使用现有账号，可能消耗额度。缺少登录时由本人操作。需要额外付费或扩大权限时让 AI 先说明影响。
+
+```text
+用 $agent-delivery 修复练习副本。
+只把练习网页和任务说明
+交给我的 DSH，不传其他材料。
+让副本能搜正文，保留原件。
+用现有服务，最多两轮，
+不新购服务、不发布。
+请另一个 AI 独立验收。
+漏测就交回 DSH 返修再验。
+给我能打开的结果、未测项
+和私人费用回执。
+```
+
+**最后你只试一步。** 在修改副本搜「海边」，应看到《周末散步》。中间的派工和复验由主 Agent 继续。只交计划或说「已派工」不算验收通过。当前会话停下后不会自行排队运行。
+
+[主 Agent 的操作步骤](../skills/agent-delivery/SKILL.md) · [运行和费用核对](../skills/agent-delivery/references/run.md)
 
 ## Matt 的技能怎么选
 

@@ -14,6 +14,8 @@
 
 ## 手里已经有一件事
 
+- [让主 Agent 安排开发、独立验收和返修](tools/install.md#一条指令交给多个-ai)
+
 - [哪里安装 Skill？复制一句话让 AI 帮你装](tools/install.md)
 - [把待办交给下一位 AI，自己在 GitHub 看进度](practices/delivery.md#怎么让下一位-ai-接手)
 - [验收时，除了按钮能点还看什么？](practices/delivery.md#验收问五件事)
