@@ -4,6 +4,12 @@
 
 **[开始学习 · 十步协作教程](skills/journey-review/references/SOP.md)**　·　[复制工作模板](templates.md)　·　[给 AI 的可选技能](skills/journey-review/SKILL.md)
 
+## 换一个 AI 也能接着做
+
+首次合作，先把[协作约定](collaboration/working-agreement.md)交给对方。下一次换工具或更新偏好时，用[更新与交接办法](collaboration/updates.md)核对版本。有仓库权限的 Agent 可以直接读链接，其他人只需收到你选择分享的文件。
+
+> 请先读协作约定，告诉我你读到的版本、这次会交什么、哪些事要等我确认。读不到文件就直说。先别写入或发布。
+
 ## 按现在想做的事找材料
 
 | 我想做什么 | 从这里开始 |
@@ -11,7 +17,9 @@
 | 组织第一轮人机协作 | [十步教程](skills/journey-review/references/SOP.md) · [六份工作模板](templates.md) |
 | 学习实践中有效的方法 | [最佳实践与适用边界](practices/README.md) |
 | 回顾真实经历，看看什么有效、哪里踩坑 | [开发实践笔记](notes/README.md) |
-| 选设计、开发和测试工具 | [工具与 Skill 选用指南](tools/README.md) |
+| 今天该用什么工具 | [按开发步骤选工具，直接复制指令](tools/README.md) |
+| 查一个技能能做什么 | [开发技能](tools/development.md) · [设计、文档和协作](tools/workspace.md) · [飞书](tools/lark.md) |
+| 看哪些工具有实际使用记录 | [实践工具清单与验证边界](tools/evidence.md) |
 | 让 AI 帮忙评审产品路径 | [可复用的 journey-review 技能](skills/journey-review/SKILL.md) |
 | 做社媒 SEO、电商获客或短视频转小游戏 | [独立的 marketing 技能库](https://github.com/Shelly-footprint/marketing)（需相应权限） |
 
