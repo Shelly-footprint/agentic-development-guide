@@ -8,6 +8,8 @@
 
 [安装和试用](../tools/install.md) · [回到首页](../README.md)
 
+[只做验收时，哪一步停下来？](../tools/chain.md#只验收不改代码) · [七个技能的分工图](../tools/chain.md)
+
 ## 一件事怎么从想法走到验收
 
 ```text

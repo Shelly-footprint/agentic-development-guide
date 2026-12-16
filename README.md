@@ -4,7 +4,9 @@
 
 [第一次做项目，帮我准备好](skills/project-start/config.md) · [我遇到了问题](#遇到什么问题) · [找工具和技能](tools/README.md) · [看真实经历](notes/README.md)
 
-**旧项目又有新想法？** [让 AI 先找出不能改丢的部分](tools/choose.md#新需求会不会改坏旧体验) · [看七个技能如何配合](tools/chain.md)
+[看七个技能如何配合](tools/chain.md) · [我只负责验收，先不发给同事](tools/chain.md#只验收不改代码) · [我装的技能同事能用吗](tools/chain.md#我装了技能同事也能用吗)
+
+**旧项目又有新想法？** [让 AI 先找出不能改丢的部分](tools/choose.md#新需求会不会改坏旧体验)
 
 ## 不知道选哪个？把这段交给 AI
 
