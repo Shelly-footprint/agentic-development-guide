@@ -53,10 +53,13 @@ class Handbook(unittest.TestCase):
         intro = visible.split('\n## ', 1)[0]
         self.assertIn('Agentic Development Guide', intro)
         self.assertIn('产品', intro)
-        routes = {urlsplit(href).path for _, _, href in LINK.findall(visible)}
+        routes = {href for _, _, href in LINK.findall(visible)}
+        self.assertIn('practices/README.md#加一个功能会动到哪里', routes)
+        self.assertIn('practices/README.md', routes)
+        pages = {urlsplit(href).path for href in routes}
         for page in ('start/README.md', 'practices/README.md', 'tools/README.md',
                      'collaboration/working-agreement.md', 'notes/README.md'):
-            self.assertIn(page, routes)
+            self.assertIn(page, pages)
         for detail in ('Download ZIP', 'exercise.html', 'before.html', 'work.html'):
             self.assertNotIn(detail, home)
 

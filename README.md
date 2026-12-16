@@ -12,7 +12,7 @@
 ## 从哪里开始？
 
 - **第一次尝试** → [快速开始](start/README.md)　用一段话让 AI 修好网页搜索，亲手对比修复前后。
-- **已经有项目** → [看完整开发流程](skills/journey-review/references/SOP.md#完整开发流程)　看哪几步由你决定，什么时候请另一个 AI 挑错。
+- **已经有项目** → [加功能前先查影响](practices/README.md#加一个功能会动到哪里)，或[看完整开发流程](skills/journey-review/references/SOP.md#完整开发流程)，了解哪些决定需要你来做。
 - **想找好用的工具** → [按场景找工具和 Skills](tools/README.md)　找到适合当前任务的工具、使用示例和安装入口。
 
 ## 这里有什么？
