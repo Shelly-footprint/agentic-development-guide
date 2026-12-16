@@ -84,13 +84,18 @@ def practice(out):
     if not out.parent.is_dir():
         raise SystemExit('请在已有目录下选择一个新的练习目录。')
     out.mkdir(mode=0o700)
+    out = out.resolve()
     shutil.copyfile(sample, out/'before.html')
     shutil.copyfile(sample, out/'work.html')
     (out/'task.md').write_text(
         '# 本地练习 · 找回收藏\n\n输入「海边」应找到正文提到海边的文章。'
         '只修改 work.html，保留 before.html。先复现再改。'
         '复测正文、原有标题搜索、无结果、清空四项。禁止联网或发布。\n', encoding='utf-8')
-    print('练习已创建。让 AI 打开 before.html 复现，再按 task.md 只修改 work.html。')
+    print('练习已创建。')
+    print('任务说明（先看任务）', (out/'task.md').as_uri())
+    print('原版（只对照，不要修改）', (out/'before.html').as_uri())
+    print('修改副本（只改这个文件）', (out/'work.html').as_uri())
+    print('请先看 task.md，再打开 before.html 复现，只修改 work.html，保留 before.html。')
 
 
 if __name__ == '__main__':
