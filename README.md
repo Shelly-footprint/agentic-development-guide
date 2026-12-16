@@ -4,6 +4,10 @@
 
 **[开始学习 · 十步协作教程](skills/journey-review/references/SOP.md)**　·　[复制工作模板](templates.md)　·　[给 AI 的可选技能](skills/journey-review/SKILL.md)
 
+## 每周五，看看这周学到了什么
+
+[本周与往期笔记](notes/README.md) · [自动复盘怎么运作](notes/weekly/README.md) · [人和 AI 如何分工](collaboration/working-agreement.md) · [约定如何更新](collaboration/updates.md)
+
 ## 换一个 AI 也能接着做
 
 首次合作，先把[协作约定](collaboration/working-agreement.md)交给对方。下一次换工具或更新偏好时，用[更新与交接办法](collaboration/updates.md)核对版本。有仓库权限的 Agent 可以直接读链接，其他人只需收到你选择分享的文件。
