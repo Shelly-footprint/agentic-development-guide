@@ -4,26 +4,22 @@
 
 > 我收藏了很多文章，过几天却找不到了。请用一篇文章走一遍从保存到找回的过程。哪里最可能出问题？我今天怎么验证？先别写代码。
 
-| 你现在想做什么 | 直接打开 |
-| --- | --- |
-| 已有计划，想请另一个 AI 找漏洞 | [复制独立评审指令](skills/journey-review/references/SOP.md#请另一个-ai-挑错) |
-| 知道什么时候需要我决定 | [完整开发流程图](skills/journey-review/references/SOP.md#完整开发流程) |
-| 看懂主 Agent 和四个角色怎么配合 | [分工图](skills/journey-review/references/SOP.md#谁负责什么) |
-| 直接复制一句话开始 | [五条常用指令](skills/journey-review/references/SOP.md#五条可以直接复制的指令) |
-| 理解为什么要先看完整用户路径 | [一次返工的教训](skills/journey-review/references/SOP.md#为什么要先看完整过程) |
+- 已有计划，想请另一个 AI 找漏洞　[复制独立评审指令](skills/journey-review/references/SOP.md#请另一个-ai-挑错)
+- 知道什么时候需要我决定　[完整开发流程图](skills/journey-review/references/SOP.md#完整开发流程)
+- 看懂主 Agent 和四个角色怎么配合　[分工图](skills/journey-review/references/SOP.md#谁负责什么)
+- 直接复制一句话开始　[五条常用指令](skills/journey-review/references/SOP.md#五条可以直接复制的指令)
+- 理解为什么要先看完整用户路径　[一次返工的教训](skills/journey-review/references/SOP.md#为什么要先看完整过程)
 
 ## 按任务找材料
 
-| 我想做什么 | 从这里开始 |
-| --- | --- |
-| 组织第一轮人机协作 | [十步教程](skills/journey-review/references/SOP.md) · [六份工作模板](templates.md) |
-| 学习实践中有效的方法 | [最佳实践与适用边界](practices/README.md) |
-| 回顾真实经历，看看什么有效、哪里踩坑 | [开发实践笔记](notes/README.md) |
-| 今天该用什么工具 | [按开发步骤选工具，直接复制指令](tools/README.md) |
-| 查一个技能能做什么 | [开发技能](tools/development.md) · [设计、文档和协作](tools/workspace.md) · [飞书](tools/lark.md) |
-| 看哪些工具有实际使用记录 | [实践工具清单与验证边界](tools/evidence.md) |
-| 让 AI 帮忙评审产品路径 | [可复用的 journey-review 技能](skills/journey-review/SKILL.md) |
-| 做社媒 SEO、电商获客或短视频转小游戏 | [独立的 marketing 技能库](https://github.com/Shelly-footprint/marketing)（需相应权限） |
+- 组织第一轮人机协作　[十步教程](skills/journey-review/references/SOP.md) · [六份工作模板](templates.md)
+- 学习实践中有效的方法　[最佳实践与适用边界](practices/README.md)
+- 回顾真实经历，看看什么有效、哪里踩坑　[开发实践笔记](notes/README.md)
+- 今天该用什么工具　[按开发步骤选工具，直接复制指令](tools/README.md)
+- 查一个技能能做什么　[开发技能](tools/development.md) · [设计、文档和协作](tools/workspace.md) · [飞书](tools/lark.md)
+- 看哪些工具有实际使用记录　[实践工具清单与验证边界](tools/evidence.md)
+- 让 AI 帮忙评审产品路径　[可复用的 journey-review 技能](skills/journey-review/SKILL.md)
+- 做社媒 SEO、电商获客或短视频转小游戏　[独立的 marketing 技能库](https://github.com/Shelly-footprint/marketing)（需相应权限）
 
 产品与设计先看第 1–5 步，开发和测试看第 6–9 步，复盘看第 10 步。
 

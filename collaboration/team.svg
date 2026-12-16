@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="440" viewBox="0 0 424 440" role="img" aria-label="我来判断，AI 帮我把事做完">
+<title>我来判断，AI 帮我把事做完</title>
+<rect width="424" height="440" rx="18" fill="#f4f6f3"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">我来判断，AI 帮我把事做完</text>
+<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#176651"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
+<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">我说清目标</text>
+<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">要解决什么，哪些事先不要做。</text>
+<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#176651"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
+<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">AI 给方案，我选方向</text>
+<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">另一位评审者先找漏洞，再由我取舍。</text>
+<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#176651"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
+<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">AI 执行，换人检查</text>
+<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">只做已确认的部分，复测保留证据。</text>
+<circle cx="37" cy="339" r="17" fill="#176651"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
+<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">我试用，决定是否交付</text>
+<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">有问题就修复，再按原步骤试一次。</text>
+<path stroke="#cbdbd4" d="M18 391h388"/><text x="20" y="422" fill="#176651" font-size="16" font-weight="600">周五回顾，留下下次还能用的方法。</text>
+</g>
+</svg>

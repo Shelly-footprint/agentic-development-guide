@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="440" viewBox="0 0 424 440" role="img" aria-label="周五，一条经验从哪里来？">
+<title>周五，一条经验从哪里来？</title>
+<rect width="424" height="440" rx="18" fill="#f4f6f3"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">周五，一条经验从哪里来？</text>
+<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#176651"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
+<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">看证据</text>
+<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">回看上次试验，这周有什么新发现？</text>
+<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#176651"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
+<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">去掉私人信息</text>
+<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">按主题补进本周笔记，保留手写内容。</text>
+<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#176651"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
+<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">放到合适的地方</text>
+<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">方法进实践页，工具进索引，图跟着讲解。</text>
+<circle cx="37" cy="339" r="17" fill="#176651"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
+<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">核对后再保存</text>
+<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">检查权限和链接，打开已发布的内容。</text>
+<path stroke="#cbdbd4" d="M18 391h388"/><text x="20" y="422" fill="#176651" font-size="16" font-weight="600">成功就给你链接。失败就私下说明原因。</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="452" viewBox="0 0 424 452" role="img" aria-label="你定目标，主 Agent 按需要分工">
+<title>你定目标，主 Agent 按需要分工</title>
+<rect width="424" height="452" rx="18" fill="#f4f6f3"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">你定目标，主 Agent 按需要分工</text>
+<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#365679"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
+<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">产品评审</text>
+<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">找一个能推翻计划的反例。</text>
+<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#365679"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
+<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">界面设计</text>
+<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">同一个任务，比较两种操作路径。</text>
+<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#365679"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
+<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">开发执行</text>
+<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">实现已确认的范围，并自己先测一遍。</text>
+<circle cx="37" cy="339" r="17" fill="#365679"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
+<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">独立验收</text>
+<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">从头试用，记录失败步骤和没测的部分。</text>
+<path stroke="#cbdbd4" d="M18 403h388"/><text x="20" y="434" fill="#176651" font-size="16" font-weight="600">主 Agent 汇总分歧，最后由你决定。</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="452" viewBox="0 0 424 452" role="img" aria-label="四种情况，分别记在哪里？">
+<title>新要求应该记在哪里？</title>
+<rect width="424" height="452" rx="18" fill="#f4f6f3"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">新要求应该记在哪里？</text>
+<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#365679"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
+<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">“这次先别发布”</text>
+<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">只在这次生效，停在草稿。</text>
+<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#365679"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
+<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">“这个项目由同事负责设计”</text>
+<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">只记在项目里，别带去其他团队。</text>
+<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#365679"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
+<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">“下次也许可以这样”</text>
+<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">先记一条观察，等你确认。</text>
+<circle cx="37" cy="339" r="17" fill="#365679"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
+<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">“以后所有项目都要这样”</text>
+<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">核对旧规则，更新个人版本并复核。</text>
+<path stroke="#cbdbd4" d="M18 403h388"/><text x="20" y="434" fill="#176651" font-size="16" font-weight="600">在线查最新版，离线交接要换新文件。</text>
+</g>
+</svg>

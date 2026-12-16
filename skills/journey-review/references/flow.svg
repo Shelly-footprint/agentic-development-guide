@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="440" viewBox="0 0 424 440" role="img" aria-label="从一个想法到交付，做四个决定">
+<title>从一个想法到交付，做四个决定</title>
+<rect width="424" height="440" rx="18" fill="#f4f6f3"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif"><text x="20" y="34" fill="#176651" font-size="19" font-weight="600">从一个想法到交付，做四个决定</text>
+<path d="M37 81v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="81" r="17" fill="#176651"/><text x="31" y="87" fill="white" font-size="18" font-weight="600">1</text>
+<text x="70" y="74" fill="#142c29" font-size="19" font-weight="600">方向值得试吗？</text>
+<text x="70" y="100" fill="#364f4a" font-size="16" font-weight="400">看反馈、画全程，请另一个 AI 找反例。</text>
+<path d="M37 167v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="167" r="17" fill="#176651"/><text x="31" y="173" fill="white" font-size="18" font-weight="600">2</text>
+<text x="70" y="160" fill="#142c29" font-size="19" font-weight="600">第一次来，用得顺吗？</text>
+<text x="70" y="186" fill="#364f4a" font-size="16" font-weight="400">试两条路线，看人在哪里停下或求助。</text>
+<path d="M37 253v86" stroke="#afd0c3" stroke-width="2"/><circle cx="37" cy="253" r="17" fill="#176651"/><text x="31" y="259" fill="white" font-size="18" font-weight="600">3</text>
+<text x="70" y="246" fill="#142c29" font-size="19" font-weight="600">先做哪一段？</text>
+<text x="70" y="272" fill="#364f4a" font-size="16" font-weight="400">写清标准，拆任务，请人检查先后顺序。</text>
+<circle cx="37" cy="339" r="17" fill="#176651"/><text x="31" y="345" fill="white" font-size="18" font-weight="600">4</text>
+<text x="70" y="332" fill="#142c29" font-size="19" font-weight="600">这个版本能交付吗？</text>
+<text x="70" y="358" fill="#364f4a" font-size="16" font-weight="400">开发自测后，换人复测，再由你亲自试。</text>
+<path stroke="#cbdbd4" d="M18 391h388"/><text x="20" y="422" fill="#176651" font-size="16" font-weight="600">确认后发布。看真实反馈，开始下一轮。</text>
+</g>
+</svg>
