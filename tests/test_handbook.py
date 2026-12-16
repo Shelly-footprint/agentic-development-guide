@@ -47,6 +47,24 @@ class Handbook(unittest.TestCase):
                         pending.append(path)
         self.assertEqual(set(pages), visited)
 
+    def test_first_visit_needs_only_the_exercise_text(self):
+        home = (ROOT / 'README.md').read_text(encoding='utf-8')
+        lesson = (ROOT / 'start/README.md').read_text(encoding='utf-8')
+        visible = re.sub(r'<details>.*?</details>', '', home, flags=re.S)
+        self.assertEqual([url for _, _, url in LINK.findall(visible)], ['start/README.md'])
+        for page in (home, lesson):
+            self.assertIn('Download ZIP', page)
+            self.assertIn('exercise.html', page)
+        prompt = FENCE.search(lesson).group(1)
+        for sample in ('周末散步', '厨房笔记', '窗台上的春天', '海边', '薄荷', '火星',
+                       '清空', 'before.html', 'work.html', '未测'):
+            self.assertIn(sample, prompt)
+        self.assertNotRegex(prompt, '请先下载|请先安装|下方清单|附上仓库')
+        after = lesson.split('## 开始自己的项目')[1]
+        self.assertEqual(len(FENCE.findall(after)), 1)
+        self.assertFalse(LINK.findall(after))
+        self.assertNotRegex(after, r'--project|Matt|setup|派工|技能')
+
     def test_inline_figures_survive_edits(self):
         embedded = set()
         for page, body in documents().items():

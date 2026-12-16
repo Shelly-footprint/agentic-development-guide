@@ -153,7 +153,7 @@ product-evolution 查旧约定。
         → 批量任务检查
 ```
 
-已有 Matt 工具时，可用 grilling 澄清、to-spec 写规格、to-tickets 拆工作。先查客户端实际是否能调用及是否会发帖。只写草稿时不用有自动发布行为的工具。拆分确认后沿用已有工作卡，避免再生成一套。[检查项目 setup](../start/README.md#用-matt-的工程技能时先做项目-setup)
+已有 Matt 工具时，可用 grilling 澄清、to-spec 写规格、to-tickets 拆工作。先查客户端实际是否能调用及是否会发帖。只写草稿时不用有自动发布行为的工具。拆分确认后沿用已有工作卡，避免再生成一套。[检查项目 setup](install.md#用-matt-的工程技能时先做项目-setup)
 
 ## 给接手的 AI
 

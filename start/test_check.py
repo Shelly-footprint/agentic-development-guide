@@ -72,15 +72,36 @@ class CheckPracticeTest(unittest.TestCase):
         self.assertEqual(list(self.home.iterdir()), [])
         self.assertEqual(list(self.codex.iterdir()), [])
 
+    def test_first_run_does_not_turn_optional_setup_into_a_to_do_list(self):
+        for args in ([], ['--practice', 'scratch']):
+            with self.subTest(args=args):
+                run = self.run_check(args)
+                self.assertEqual(run.returncode, 0, run.stderr)
+                for word in ('未在常用目录发现', '未发现常见文件', 'Matt', 'project-start'):
+                    self.assertNotIn(word, run.stdout)
+                if args:
+                    self.assertIn('练习已创建', run.stdout)
+                    self.assertNotIn('只读检查', run.stdout)
+                else:
+                    self.assertIn('无需安装', run.stdout)
+
+    def test_detailed_check_only_when_requested(self):
+        run = self.run_check(['--details'])
+        self.assertEqual(run.returncode, 0, run.stderr)
+        self.assertIn('project-start', run.stdout)
+        self.assertIn('待办位置', run.stdout)
+        self.assertEqual(list(self.project.iterdir()), [])
+
     def test_project_start_does_not_claim_activation(self):
         folder = self.codex/'skills'/'project-start'
         folder.mkdir(parents=True)
         entry = folder/'SKILL.md'
         body = '---\nname: project-start\n---\nlocal version'
         entry.write_text(body, encoding='utf-8')
-        result = self.run_check(['--project', str(self.project)])
+        result = self.run_check(['--project', str(self.project), '--details'])
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn('project-start 发现文件，需新会话试用', result.stdout)
+        self.assertIn('未验证能否调用', self.run_check([]).stdout)
         self.assertEqual(entry.read_text(encoding='utf-8'), body)
         self.assertEqual(list(self.project.iterdir()), [])
 

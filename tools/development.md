@@ -1,6 +1,6 @@
 # 开发技能怎么选
 
-**第一次准备项目？** [交给 project-start 检查](../skills/project-start/config.md)。[按问题选其他技能](choose.md)。使用 Matt 工程技能时再[核对项目 setup](../start/README.md#用-matt-的工程技能时先做项目-setup)。
+**第一次准备项目？** [交给 project-start 检查](../skills/project-start/config.md)。[按问题选其他技能](choose.md)。使用 Matt 工程技能时再[核对项目 setup](install.md#用-matt-的工程技能时先做项目-setup)。
 
 [工具首页](README.md) · [实际调用与验证](evidence.md) · [协作教程](../skills/journey-review/references/SOP.md)
 
