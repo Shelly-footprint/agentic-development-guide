@@ -84,6 +84,15 @@ class CheckPracticeTest(unittest.TestCase):
         self.assertEqual(entry.read_text(encoding='utf-8'), body)
         self.assertEqual(list(self.project.iterdir()), [])
 
+    def test_task_alone_covers_another_article_and_the_scope(self):
+        result = self.run_check(['--practice', 'example'])
+        self.assertEqual(result.returncode, 0, result.stderr)
+        task = (self.project/'example'/'task.md').read_text(encoding='utf-8')
+        for expected in ('海边', '厨房', '火星', '清空', '「薄荷」只找到《窗台上的春天》',
+                         '只验搜索列表', '打开原文未测'):
+            with self.subTest(expected=expected):
+                self.assertIn(expected, task)
+
     def test_success_prints_three_real_file_uris_with_special_relative_path(self):
         name = '练习 目录 #1'
         result = self.run_check(

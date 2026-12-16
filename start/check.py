@@ -88,9 +88,18 @@ def practice(out):
     shutil.copyfile(sample, out/'before.html')
     shutil.copyfile(sample, out/'work.html')
     (out/'task.md').write_text(
-        '# 本地练习 · 找回收藏\n\n输入「海边」应找到正文提到海边的文章。'
-        '只修改 work.html，保留 before.html。先复现再改。'
-        '复测正文、原有标题搜索、无结果、清空四项。禁止联网或发布。\n', encoding='utf-8')
+        '# 本地练习 · 找回收藏\n\n'
+        '只修改 work.html，保留 before.html。先复现再改。禁止联网或发布。\n\n'
+        '1. 修改前两份网页都搜不到「海边」，都能搜到「厨房」。不符就先查版本。\n'
+        '2. 让副本同时搜索标题和正文。\n'
+        '3. 在副本逐项核对标题和结果数。\n\n'
+        '- 「海边」只找到《周末散步》。\n'
+        '- 「厨房」只找到《厨房笔记》。\n'
+        '- 「火星」没有结果，页面提示换词。\n'
+        '- 点清空后重新显示全部三篇。\n'
+        '- 换一篇抽查。「薄荷」只找到《窗台上的春天》。\n\n'
+        '只验搜索列表。按日期查找和打开原文未测。交回两份网页及各项实际结果。'
+        '没法操作就写未测。\n', encoding='utf-8')
     print('练习已创建。')
     print('任务说明（先看任务）', (out/'task.md').as_uri())
     print('原版（只对照，不要修改）', (out/'before.html').as_uri())
