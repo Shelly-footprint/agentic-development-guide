@@ -25,7 +25,7 @@
 | [人机协作](collaboration/working-agreement.md) | 分清谁做决定，怎样让多个 AI 分工、交接、独立评审和控制成本。 |
 | [实践笔记](notes/README.md#从真实麻烦找到可复用的办法) | 看真实案例，了解什么做法有效、哪里踩过坑、下次怎样验证。 |
 
-**Skill 是写给 AI 的一份可复用的办事说明。** 比如你说「帮我验收」，[交付前的六层评审](skills/journey-review/references/SOP.md#交给你试用之前)会先让没看过答案的 AI 试一次，再查旧问题有没有解决。也可以查看[验收工具](tools/choose.md#交付前替我试一次)。
+**Skill 是写给 AI 的一份可复用的办事说明。** 比如你说「帮我验收」，[交付前的六层评审](skills/journey-review/references/SOP.md#交给你试用之前)会先让没看过答案的 AI 试一次，再查旧问题有没有解决。看[两位 AI 试用时发现了什么](notes/independent-testing.md)，或查看[验收工具](tools/choose.md#交付前替我试一次)。
 
 ## 这个仓库如何持续成长？
 

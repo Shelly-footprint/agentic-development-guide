@@ -17,7 +17,7 @@
 
 ## 从真实麻烦找到可复用的办法
 
-- 操作走通了，新人却不知道下一步怎么做。[先试再给答案的教训与六层检查](../skills/journey-review/references/SOP.md#交给你试用之前) → [复制试用指令](../skills/journey-review/references/SOP.md#请独立的人验收)
+- 操作走通了，新人却不知道下一步怎么做。[为什么走完了全程，还是漏掉了问题？](independent-testing.md) → [怎样分工](independent-testing.md#下次谁来测) → [复制试用指令](independent-testing.md#可以直接复制的指令)
 
 - 对话里看懂了，文档里又要自己拼步骤。[为什么只核对链接不够](weekly/2026-W51.md#这次返工让我学到什么) → [换人试读](../practices/README.md#网页试读)
 

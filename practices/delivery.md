@@ -63,6 +63,8 @@ AI 整理交接包，按授权执行
 
 ## 交付前的六层评审
 
+只说「帮我测试」时，主 Agent 主动安排独立试用。单点修复查相邻操作，整版可让两位分别验证完整过程和不同条件。[看两次真实试用为什么结论不同](../notes/independent-testing.md)。
+
 按[六层示例与分工](../skills/journey-review/references/SOP.md#交给你试用之前)组织一次独立体验。想直接使用，可以[复制验收指令](../skills/journey-review/references/SOP.md#请独立的人验收)。下面五个具体追问帮助找证据，另外要查每条历史反馈是否在这个版本真正解决。
 
 ## 验收问五件事
