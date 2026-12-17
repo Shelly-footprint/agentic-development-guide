@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="982" viewBox="0 0 420 982" role="img" aria-labelledby="title desc">
   <title id="title">从想法到验收，七个技能怎么配合</title>
-  <desc id="desc">按需检查环境。新产品比较路径，已有产品先核对原决定，需要比方案时把差异交给左边。你确认方案后，先查旧单再拟需求和待办草稿。核准范围再查版本与依赖。未核实就留在草稿。有授权才执行。独立验收后由你试用和决定，复盘进入下一轮。已有版本可直接验收。</desc>
+  <desc id="desc">按需检查环境。新产品比较路径，已有产品先核对原决定，需要比方案时把差异交给左边。你确认方案后，先查旧单再拟需求和待办草稿。核准范围再查版本与依赖。未核实就留在草稿。有授权才执行。换人先独立试用，再核对旧要求，通过的部分由你试用和决定，复盘进入下一轮。已有版本可直接验收。</desc>
   <rect width="420" height="982" rx="18" fill="#f4f7f5"/>
   <g font-family="system-ui, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle">
     <rect x="14" y="14" width="392" height="69" rx="11" fill="#124d42" stroke="#124d42"/>
@@ -57,8 +57,8 @@
     <path d="M210 682V695" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
     <path d="M205 693h10l-5 7z" fill="#478274"/>
     <rect x="35" y="700" width="350" height="62" rx="11" fill="#fff" stroke="#bbd5cc"/>
-    <text x="210" y="724" font-size="19" font-weight="600" fill="#163e37">换人独立验收，复测新旧路径</text>
-    <text x="210" y="748" font-size="17" font-weight="550" fill="#136351">product-acceptance</text>
+    <text x="210" y="724" font-size="19" font-weight="600" fill="#163e37">换人先独立试，再核对旧要求</text>
+    <text x="210" y="748" font-size="17" font-weight="550" fill="#136351">journey-review → product-acceptance</text>
     <path d="M210 762V775" stroke="#478274" stroke-width="2" fill="none" stroke-linejoin="round"/>
     <path d="M205 773h10l-5 7z" fill="#478274"/>
     <rect x="35" y="780" width="350" height="42" rx="11" fill="#fff1d8" stroke="#e6c486"/>

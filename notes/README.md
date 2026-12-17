@@ -17,6 +17,8 @@
 
 ## 从真实麻烦找到可复用的办法
 
+- 操作走通了，新人却不知道下一步怎么做。[先试再给答案的教训与六层检查](../skills/journey-review/references/SOP.md#交给你试用之前) → [复制试用指令](../skills/journey-review/references/SOP.md#请独立的人验收)
+
 - 对话里看懂了，文档里又要自己拼步骤。[为什么只核对链接不够](weekly/2026-W51.md#这次返工让我学到什么) → [换人试读](../practices/README.md#网页试读)
 
 - 每个功能单独试都能用，连起来却走不通。[当时漏问了什么](../skills/journey-review/references/SOP.md#为什么要先看完整过程) → [比较两条路径](../tools/choose.md#动手前先试两条路)

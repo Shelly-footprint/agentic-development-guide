@@ -54,11 +54,11 @@
 
 ## 交付前替我试一次
 
-**界面写着保存成功，重新打开还在吗？** 把可试用版本交给没参与实现的 AI。只有截图时只能判断看起来是否清楚。
+**界面写着保存成功，重新打开还在吗？** 由 journey-review 安排没参与实现的 AI 先试，再查旧要求。只有截图时只能判断看起来是否清楚。
 
-> 请从空白状态新增一篇虚构收藏，关闭再打开，尝试找回它。只在测试环境操作。给我第一次犹豫的位置、失败的步骤和证据。没操作的地方写未测，最后只留我最该试的一步。
+> 交给我体验前请用 journey-review 先做六层评审。让没参与设计和开发的 AI 打开测试版，保存一篇虚构文章，关闭再打开，尝试找回它。先收集首次尝试和卡点，再对照历史反馈与旧要求。只用假数据，附证据和未测项，最后只留我最该试的一步。不要修改产品或发布。
 
-[product-acceptance · 看执行步骤](../skills/product-acceptance/SKILL.md) · [验收问五件事](../practices/delivery.md#验收问五件事)
+[先用 journey-review 安排独立试用](../skills/journey-review/SKILL.md) → [再用 product-acceptance 复核问题](../skills/product-acceptance/SKILL.md) · [交付前的六层评审](../practices/delivery.md#交付前的六层评审)
 
 ## 让下一位接着做
 
