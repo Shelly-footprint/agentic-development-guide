@@ -13,6 +13,7 @@
 
 - **第一次尝试** → [快速开始](start/README.md)　用一段话让 AI 修好网页搜索，亲手对比修复前后。
 - **已经有项目** → [加功能前先查影响](practices/README.md#加一个功能会动到哪里)，或[看完整开发流程](skills/journey-review/references/SOP.md#完整开发流程)，了解哪些决定需要你来做。
+- **有几个项目，想换助手接着做** → [找回选中的那一版](practices/project-files.md)　查原件、分清用途、保留决定和下一步。
 - **想找好用的工具** → [按场景找工具和 Skills](tools/README.md)　找到适合当前任务的工具、使用示例和安装入口。
 
 ## 这里有什么？
